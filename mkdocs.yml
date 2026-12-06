@@ -1,7 +1,8 @@
 site_name: Amine Hadj-Youcef
 site_description: >-
-  PhD in AI/ML, Technical Lead Data Platform. Machine Learning, MLOps, Big Data
-  and Cloud Architecture. Articles, projects and publications.
+  Technical Lead – Data & AI Platforms. Databricks, AWS, MLOps/LLMOps and Cloud
+  Architecture. PhD in signal & image processing. Articles, projects and
+  publications.
 site_author: Amine Hadj-Youcef
 site_url: https://aminehy.github.io/
 copyright: Copyright &copy; 2024-2026 Amine Hadj-Youcef
@@ -47,6 +48,9 @@ theme:
 extra_css:
   - assets/stylesheets/extra.css
 
+extra_javascript:
+  - assets/javascripts/email.js
+
 plugins:
   - search
   - redirects:
@@ -58,7 +62,7 @@ plugins:
         posts/setup_databricks_aws/setup.md: blog/posts/setup-databricks-aws.md
         posts/index.md: blog/index.md
         article.md: medium.md
-        cv_fr.md: resume.md
+        cv_fr.md: resume-fr.md
         cv_en.md: resume.md
   - blog:
       blog_dir: blog
@@ -125,3 +129,6 @@ nav:
   - Publications: publications.md
   - Resume: resume.md
   - Contact: contact.md
+
+not_in_nav: |
+  /resume-fr.md

@@ -1,12 +1,12 @@
 ---
-description: "PhD-level AI engineer with 14+ years in Machine Learning (since 2012), Data Engineering and Cloud Architecture. Expertise, clients, teaching and publications."
+description: "Technical Lead – Data & AI Platforms with 14+ years in Machine Learning (since 2012), Data Engineering and Cloud Architecture. Expertise, clients, teaching and publications."
 ---
 
 # About
 
 ![JWST project presentation at CentraleSupélec](assets/images/jwst_phd.jpeg){ align=right width=300 }
 
-I'm a **PhD-level AI engineer with 14+ years of experience** in Machine Learning (since 2012), Data Engineering and Cloud Architecture. I build scalable AI platforms that solve real problems in energy, transport, finance and industry.
+I'm a **Technical Lead – Data & AI Platforms with 14+ years of experience** in Machine Learning (since 2012), Data Engineering and Cloud Architecture, with a PhD in signal & image processing (Université Paris-Saclay). I build scalable AI platforms that solve real problems in energy, transport, finance and industry.
 
 My approach combines academic rigor with pragmatic engineering: production-ready solutions with measurable business impact.
 
