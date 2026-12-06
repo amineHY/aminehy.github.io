@@ -1,4 +1,5 @@
 ---
+description: "Guide de préparation des données pour l'analyse exploratoire : import, nettoyage et sélection des features."
 slug: guide-data-preparation-eda
 date: 2021-03-05
 categories:

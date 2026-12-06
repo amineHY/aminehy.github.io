@@ -9,17 +9,18 @@ The site is built with link:https://squidfunk.github.io/mkdocs-material/[MkDocs 
 
 [source, bash]
 ----
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-mkdocs serve            # http://127.0.0.1:8000
+uv sync                  # installs the pinned dependencies from uv.lock
+uv run mkdocs serve      # http://127.0.0.1:8000
 ----
 
 Check before pushing:
 
 [source, bash]
 ----
-NO_MKDOCS_2_WARNING=1 mkdocs build --strict
+NO_MKDOCS_2_WARNING=1 uv run --frozen mkdocs build --strict
 ----
+
+Dependencies live in `pyproject.toml` and `uv.lock`. There is no Python code in this repository, so ruff and ty are not configured.
 
 == Layout
 
@@ -30,7 +31,9 @@ NO_MKDOCS_2_WARNING=1 mkdocs build --strict
 | `docs/*.md` | Home, About, Projects, Publications, Resume, Contact
 | `docs/blog/posts/` | One Markdown file per article
 | `docs/assets/` | Images and `stylesheets/extra.css` (theme)
-| `mkdocs.yml` | Navigation, theme, plugins
+| `includes/` | HTML snippets shared by several pages (logo lists)
+| `overrides/` | Theme override: Open Graph tags and JSON-LD
+| `mkdocs.yml` | Navigation, theme, plugins, redirects from the old Hugo URLs
 |===
 
 == Add an article

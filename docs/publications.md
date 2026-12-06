@@ -1,3 +1,7 @@
+---
+description: "8 peer-reviewed publications in signal and image processing, astrophysics and machine learning."
+---
+
 # Publications
 
 8 peer-reviewed publications in international journals and conferences. Profile: [Google Scholar](https://scholar.google.com/citations?user=NXUvxIMAAAAJ&hl=en) · [HAL](https://cv.hal.science/mohamed-elamine-hadj-youcef).

@@ -1,3 +1,7 @@
+---
+description: "Case studies in AI/ML, data engineering and cloud architecture: real-time energy optimization, predictive maintenance, LLM document classification."
+---
+
 # Projects & case studies
 
 Selected projects in AI/ML, Data Engineering and Cloud Architecture. Client details are kept confidential; these case studies illustrate the challenges I solve.
