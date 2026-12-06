@@ -52,7 +52,7 @@ During the first days of the mission, you should focus on the following points:
 
 ### Sign up to Databricks (AWS cloud)
 
-- Head over to https://databricks.com/try-databricks and create a new databricks account. Make sure to enter the workspace name and AWS region
+- Head over to <https://databricks.com/try-databricks> and create a new databricks account. Make sure to enter the workspace name and AWS region
 
 ![Screenshot](../../assets/setup_databricks/Lets-set-up-your-first-workspace.png){ loading=lazy }
 
@@ -60,7 +60,7 @@ During the first days of the mission, you should focus on the following points:
 
 ![Screenshot](../../assets/setup_databricks/Pasted-Graphic-3.png){ loading=lazy }
 
-- Email address of the Databricks Onboarding Desk :  onboarding-help@databricks.com
+- Email address of the Databricks Onboarding Desk : <onboarding-help@databricks.com>
 
 ### Create a Databricks workspace
 

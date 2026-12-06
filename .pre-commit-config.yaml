@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v4.6.0
+    rev: v6.0.0
     hooks:
       - id: check-yaml
         args: [--unsafe]
@@ -14,3 +14,48 @@ repos:
       - id: detect-private-key
       - id: no-commit-to-branch
         args: [--branch, master]
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+        types_or: [python, pyi]
+      - id: ruff-format
+        types_or: [python, pyi, markdown]
+
+  - repo: https://github.com/adrienverge/yamllint
+    rev: v1.38.0
+    hooks:
+      - id: yamllint
+
+  - repo: https://github.com/DavidAnson/markdownlint-cli2
+    rev: v0.24.2
+    hooks:
+      - id: markdownlint-cli2
+
+  - repo: https://github.com/rhysd/actionlint
+    rev: v1.7.12
+    hooks:
+      - id: actionlint
+
+  - repo: local
+    hooks:
+      - id: ty
+        name: ty (type check)
+        entry: uv run --frozen ty check
+        language: system
+        types: [python]
+        pass_filenames: false
+      - id: pytest
+        name: pytest (site structure)
+        entry: uv run --frozen pytest
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: mkdocs-build
+        name: mkdocs build --strict
+        entry: env NO_MKDOCS_2_WARNING=1 uv run --frozen mkdocs build --strict
+        language: system
+        pass_filenames: false
+        files: ^(docs/|includes/|overrides/|mkdocs\.yml)
