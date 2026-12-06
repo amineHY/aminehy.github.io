@@ -1,9 +1,66 @@
 = README
 :toc: auto
 
-image:https://github.com/amineHY/aminehy.github.io/actions/workflows/hugo.yml/badge.svg["Deploy Hugo site to Pages", link="https://github.com/amineHY/aminehy.github.io/actions/workflows/hugo.yml"]
+image:https://github.com/amineHY/aminehy.github.io/actions/workflows/pages.yml/badge.svg["Deploy MkDocs site to Pages", link="https://github.com/amineHY/aminehy.github.io/actions/workflows/pages.yml"]
 
-== Installation
+The site is built with link:https://squidfunk.github.io/mkdocs-material/[MkDocs Material]. Pages are plain Markdown in `docs/`.
+
+== Run locally
+
+[source, bash]
+----
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+mkdocs serve            # http://127.0.0.1:8000
+----
+
+Check before pushing:
+
+[source, bash]
+----
+NO_MKDOCS_2_WARNING=1 mkdocs build --strict
+----
+
+== Layout
+
+[cols="1,3"]
+|===
+| Path | Holds
+
+| `docs/*.md` | Home, About, Projects, Publications, Resume, Contact
+| `docs/blog/posts/` | One Markdown file per article
+| `docs/assets/` | Images and `stylesheets/extra.css` (theme)
+| `mkdocs.yml` | Navigation, theme, plugins
+|===
+
+== Add an article
+
+Create `docs/blog/posts/my-article.md`:
+
+[source, markdown]
+----
+---
+date: 2026-12-06
+slug: my-article
+categories:
+  - AI Engineering
+---
+
+# Title
+
+Intro paragraph.
+
+<!-- more -->
+
+Rest of the article. Mermaid diagrams, admonitions, tabs and task lists are enabled.
+----
+
+Merging to `master` deploys through GitHub Actions (`.github/workflows/pages.yml`).
+
+== Legacy Hugo sources
+
+The previous Hugo + AsciiDoc site (`config.toml`, `content/`, `layouts/`, `themes/`) is kept for reference only and is no longer built.
+
 
 * Installation of link:https://go.dev/doc/install[Go]
 * Installation of link:https://gohugo.io/installation/linux/[Hugo]

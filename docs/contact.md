@@ -1,0 +1,64 @@
+# Contact
+
+Interested in discussing a project? I'm always happy to talk about:
+
+- :material-briefcase: **Consulting** on AI/ML projects
+- :material-lightbulb-on: **Architecture design** for data platforms
+- :material-account-group: **Technical training** for engineering teams
+- :material-microphone: **Speaking** at conferences and meetups
+- :material-handshake: **Collaboration** on research projects
+
+<div class="grid cards" markdown>
+
+-   :material-email: **[hadjyoucef.amine@gmail.com](mailto:hadjyoucef.amine@gmail.com)**
+
+    ---
+
+    Best way to reach me. I usually reply within 24-48 hours.
+
+-   :fontawesome-brands-linkedin: **[linkedin.com/in/aminehy](https://www.linkedin.com/in/aminehy/)**
+
+    ---
+
+    Professional profile and messages.
+
+-   :fontawesome-brands-github: **[github.com/aminehy](https://github.com/aminehy/)**
+
+    ---
+
+    Code and teaching materials.
+
+-   :fontawesome-brands-medium: **[amine-hy.medium.com](https://amine-hy.medium.com/)**
+
+    ---
+
+    Technical articles.
+
+</div>
+
+## Availability
+
+- Full-time positions in Data Engineering & AI architecture
+- Contract / consulting work (3-12 months)
+- Part-time advisory roles
+- Technical training sessions (1-5 days)
+- Conference speaking, in person or remote
+
+## How I can help
+
+=== "Companies"
+
+    - **AI/ML strategy**: roadmap and feasibility assessment
+    - **Platform architecture**: cloud-native data platforms
+    - **Data engineering**: scalable pipelines and infrastructure
+    - **MLOps**: production ML systems
+    - **Team training**: upskilling your engineers
+
+=== "Organizations"
+
+    - **Technical workshops**: hands-on training
+    - **Keynotes**: industry conferences and events
+    - **Curriculum development**: data science course design
+    - **Mentorship**: career guidance for engineers
+
+**Location:** Île-de-France, France · **Languages:** French (native), English (fluent), Arabic (native)
