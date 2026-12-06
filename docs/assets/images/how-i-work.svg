@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif">
+  <title id="t">How I work</title>
+  <desc id="d">Four steps: understand the problem, design the architecture, build and ship to production, then measure and iterate.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <style>
+      .flow { stroke-dasharray: 8 8; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -16; } }
+      .node { transform-box: fill-box; transform-origin: center; animation: pulse 4s ease-in-out infinite; }
+      .n2 { animation-delay: 1s; } .n3 { animation-delay: 2s; } .n4 { animation-delay: 3s; }
+      @keyframes pulse { 0%, 20%, 100% { transform: scale(1); } 10% { transform: scale(1.12); } }
+      .num { fill: #0f172a; font-size: 18px; font-weight: 700; }
+      .ttl { fill: #f8fafc; font-size: 17px; font-weight: 600; }
+      .sub { fill: #94a3b8; font-size: 13px; }
+      @media (prefers-reduced-motion: reduce) { .flow, .node { animation: none; } }
+    </style>
+  </defs>
+  <rect width="960" height="220" rx="18" fill="url(#bg)"/>
+  <path class="flow" d="M150 82 H330 M390 82 H570 M630 82 H810" stroke="url(#line)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path class="flow" d="M870 82 H925 V205 H35 V82 H90" stroke="#2dd4bf" stroke-opacity=".35" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <g class="node n1"><circle cx="120" cy="82" r="30" fill="#818cf8"/><text class="num" x="120" y="89" text-anchor="middle">1</text></g>
+  <g class="node n2"><circle cx="360" cy="82" r="30" fill="#6fb6f0"/><text class="num" x="360" y="89" text-anchor="middle">2</text></g>
+  <g class="node n3"><circle cx="600" cy="82" r="30" fill="#4fd1c5"/><text class="num" x="600" y="89" text-anchor="middle">3</text></g>
+  <g class="node n4"><circle cx="840" cy="82" r="30" fill="#2dd4bf"/><text class="num" x="840" y="89" text-anchor="middle">4</text></g>
+
+  <g text-anchor="middle">
+    <text class="ttl" x="120" y="140">Understand</text>
+    <text class="sub" x="120" y="160">the real problem</text>
+    <text class="ttl" x="360" y="140">Design</text>
+    <text class="sub" x="360" y="160">the right architecture</text>
+    <text class="ttl" x="600" y="140">Build &amp; ship</text>
+    <text class="sub" x="600" y="160">to production</text>
+    <text class="ttl" x="840" y="140">Measure</text>
+    <text class="sub" x="840" y="160">and iterate</text>
+  </g>
+  <text class="sub" x="480" y="195" text-anchor="middle">continuous feedback loop</text>
+</svg>

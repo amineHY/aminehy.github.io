@@ -2,7 +2,7 @@
 
 ![JWST project presentation at CentraleSupélec](assets/images/jwst_phd.jpeg){ align=right width=300 }
 
-I'm a **PhD-level AI engineer with 10+ years of experience** in Machine Learning, Data Engineering and Cloud Architecture. I build scalable AI platforms that solve real problems in energy, transport, finance and industry.
+I'm a **PhD-level AI engineer with 14+ years of experience** in Machine Learning (since 2012), Data Engineering and Cloud Architecture. I build scalable AI platforms that solve real problems in energy, transport, finance and industry.
 
 My approach combines academic rigor with pragmatic engineering: production-ready solutions with measurable business impact.
 
@@ -49,7 +49,16 @@ My approach combines academic rigor with pragmatic engineering: production-ready
 
 ## Experience & clients
 
-Over the past decade I have worked with **Engie Solutions**, **GreenFlex – TotalEnergies**, **SNCF Réseau**, **TAG Heuer – LVMH**, **Drone Volt Group** and research institutions.
+Over the years I have worked with **Engie Solutions**, **GreenFlex – TotalEnergies**, **SNCF Réseau**, **TAG Heuer – LVMH**, **Drone Volt Group** and research institutions.
+
+<div class="logo-row">
+<img src="../assets/logos/engie.svg" alt="Engie">
+<img src="../assets/logos/greenflex.jpg" alt="GreenFlex">
+<img src="../assets/logos/totalenergies.svg" alt="TotalEnergies">
+<img src="../assets/logos/sncf.svg" alt="SNCF Réseau">
+<img src="../assets/logos/tag.svg" alt="TAG Heuer">
+<img src="../assets/logos/dronevolt.svg" alt="Drone Volt">
+</div>
 
 - :material-check: Designed ML pipelines processing millions of records daily
 - :material-check: Architected cloud-native platforms reducing costs by 40%
@@ -88,6 +97,20 @@ Over the past decade I have worked with **Engie Solutions**, **GreenFlex – Tot
 
 Université Paris-Saclay · CentraleSupélec · Université de Bordeaux · École Nationale Polytechnique (Algiers) · École de technologie supérieure (Montréal).
 
+<div class="logo-row">
+<img src="../assets/logos/saclay.svg" alt="Université Paris-Saclay">
+<img src="../assets/logos/supelec.svg" alt="CentraleSupélec">
+<img src="../assets/logos/bordeaux.svg" alt="Université de Bordeaux">
+</div>
+
 ## Training clients
 
 Atos · TF1 · Bouygues · Decathlon · Micropole · Lucy in the Cloud · Sopra Steria · M2i · OpenClassrooms · Polytech Paris-Sud · ESI.
+
+<div class="logo-row">
+<img src="../assets/logos/atos.svg" alt="Atos">
+<img src="../assets/logos/tf1.svg" alt="TF1">
+<img src="../assets/logos/bouygues.svg" alt="Bouygues">
+<img src="../assets/logos/decathlon.svg" alt="Decathlon">
+<img src="../assets/logos/sopra.svg" alt="Sopra Steria">
+</div>
