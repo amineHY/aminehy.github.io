@@ -10,6 +10,11 @@ description: "CV d'Amine Hadj-Youcef : Technical Lead Data Platform, expérience
 
 <div class="timeline" markdown>
 
+**ENGIE LEI** · Courbevoie, France · actuel
+{ .tl-title }
+
+Technical lead Data Platform : cadrage technique, recevabilité des demandes et conduite de la plateforme, définition et respect des standards, montée en compétence et formation des équipes.
+
 **Engie Solutions** · La Défense, France
 { .tl-title }
 

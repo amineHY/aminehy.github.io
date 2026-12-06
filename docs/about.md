@@ -53,7 +53,7 @@ My approach combines academic rigor with pragmatic engineering: production-ready
 
 ## Experience & clients
 
-Over the years I have worked with **Engie Solutions**, **GreenFlex – TotalEnergies**, **SNCF Réseau**, **TAG Heuer – LVMH**, **Drone Volt Group** and research institutions.
+Over the years I have worked with **ENGIE** (LEI and Solutions), **GreenFlex – TotalEnergies**, **SNCF Réseau**, **TAG Heuer – LVMH**, **Drone Volt Group** and research institutions.
 
 <div class="logo-row">
 --8<-- "logos-worked-with.html"
