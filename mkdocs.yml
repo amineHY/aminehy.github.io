@@ -4,9 +4,6 @@ site_description: >-
   and Cloud Architecture. Articles, projects and publications.
 site_author: Amine Hadj-Youcef
 site_url: https://aminehy.github.io/
-repo_url: https://github.com/aminehy/aminehy.github.io
-repo_name: aminehy/aminehy.github.io
-edit_uri: edit/master/docs/
 copyright: Copyright &copy; 2024-2026 Amine Hadj-Youcef
 
 theme:
