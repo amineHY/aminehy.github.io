@@ -20,7 +20,13 @@ Check before pushing:
 NO_MKDOCS_2_WARNING=1 uv run --frozen mkdocs build --strict
 ----
 
-Dependencies live in `pyproject.toml` and `uv.lock`. There is no Python code in this repository, so ruff and ty are not configured.
+Dependencies live in `pyproject.toml` and `uv.lock`. Lint and tests (Python with ruff/ty/pytest, Markdown, YAML, GitHub Actions) run through pre-commit and in CI:
+
+[source, bash]
+----
+uv run pre-commit install            # once, enables the git hook
+uv run pre-commit run --all-files    # same checks as CI
+----
 
 == Layout
 

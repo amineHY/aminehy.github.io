@@ -1,63 +1,74 @@
 ---
-description: "CV d'Amine Hadj-Youcef : Technical Lead Data Platform, expériences, formation et compétences en IA, data engineering et cloud."
+description: "Resume of Amine Hadj-Youcef: Technical Lead – Data & AI Platforms. Experience, education and skills in Databricks, AWS, MLOps and AI."
 ---
 
 # Resume
 
-*Version française.*
+[:material-translate: Version française](resume-fr.md){ .md-button }
 
-## Expérience professionnelle
+## Experience
 
 <div class="timeline" markdown>
 
-**Engie Solutions** · La Défense, France
+**ENGIE** · Paris, France · Jul 2025 – present
 { .tl-title }
 
-Technical lead d'une nouvelle plateforme d'intelligence de données sur le Cloud et migration de projets d'Informatica vers Databricks.
+Technical Lead – Data Platform, AI & Solution Architecture: technical scoping, intake of requests and running of the platform, definition and enforcement of standards, upskilling and training of teams.
 
-**GreenFlex – filiale TotalEnergies** · Paris, France
+**ENGIE Solutions France** · Paris, France · Jun 2024 – Jul 2025
 { .tl-title }
 
-Amélioration de la plateforme GreenFlex-IQ en production, conception et implémentation de pipelines de données sur Databricks et AWS, déploiement de modèles de machine learning, intégration de LLM pour automatiser la saisie des factures.
+Technical lead of a new cloud data intelligence platform, deployment and migration of projects from Informatica to Databricks.
 
-**SNCF Réseau** · Saint-Denis, France · nov. 2020 – présent
+**GreenFlex (TotalEnergies subsidiary)** · Paris, France · May 2023 – May 2024
 { .tl-title }
 
-Responsable de la validation et de la préparation des pipelines de données, gestion de projets d'IA, encadrement d'équipe et développement d'une application de détection de pannes : taux de détection de 5 % à 100 %.
+Senior Data Engineer – MLOps. Improved the GreenFlex-IQ platform in production, designed and implemented data pipelines on Databricks and AWS, deployed machine learning models and integrated LLMs to automate invoice entry.
+
+**OpenClassrooms** · Remote · Dec 2020 – Feb 2024
+{ .tl-title }
+
+Mentor Data Scientist & Machine Learning Engineer. Coached and guided 10+ data scientists and ML engineers through project management and assessment, and supported them toward successful certifications.
+
+**SNCF Réseau** · Paris, France · Nov 2020 – May 2023
+{ .tl-title }
+
+Senior Data Engineer / Scientist. Led a team serving SNCF Réseau needs and turned business requirements into AI solutions. Owned the validation, ingestion and preparation of massive train data pipelines for a €900k contract, and mentored 4 junior engineers. Designed and built an automated fault-detection application for speed sensors, improving maintenance efficiency across the French rail network.
 
 **TAG Heuer / LVMH W&J** · Paris, France · 2020
 { .tl-title }
 
-Amélioration de la montre TAG Heuer Connected : algorithmes pour les données IoT et tableau de bord pour les parties prenantes.
+Improved the TAG Heuer Connected watch: algorithms for IoT data and a dashboard for stakeholders.
 
 **Drone Volt Group** · Villepinte, France · 2019
 { .tl-title }
 
-Modèle de détection d'incendie pour caméra de drone, formation de l'équipe commerciale et présentation du produit, générant un investissement significatif.
+Fire-detection model for a drone camera, sales-team training and product presentation, which generated significant investment.
 
 **Institut d'Astrophysique Spatiale** · Orsay, France · 2015 – 2018
 { .tl-title }
 
-Projet JWST (NASA/ESA/CSA) : outils de traitement de données, articles scientifiques et présentations internationales.
+JWST project (NASA/ESA/CSA): data-processing tools, scientific papers and international talks.
 
 </div>
 
-## Éducation
+## Education
 
-- **Doctorat**, Université Paris-Saclay, France (2018)
-- **Master**, Université de Bordeaux, France (2015)
-- **Diplôme d'ingénieur**, École Nationale Polytechnique, Algérie (2012)
+- **PhD in signal & image processing**, Université Paris-Saclay, France (2018)
+- **Master's degree**, Université de Bordeaux, France (2015)
+- **Engineering degree**, École Nationale Polytechnique, Algeria (2012)
 
 ## Certifications
 
 Lakehouse Fundamentals (Databricks, 2022) · Mentor AI (HackerMaker, 2019)
 
-## Compétences techniques
+## Technical skills
 
 | | |
 |---|---|
-| **Langages** | Python, SQL, Shell |
-| **Technologies** | Apache Spark, Apache Airflow, Docker, Kubernetes, Azure / GCP / AWS |
-| **Machine Learning** | TensorFlow, Keras, PyTorch, scikit-learn |
-| **Visualisation** | Matplotlib, Seaborn, Power BI |
+| **Languages** | Python, SQL, Shell |
+| **Data platform** | Databricks, Unity Catalog, Delta Lake, Apache Spark, Apache Kafka, Apache Airflow |
+| **Cloud & DevOps** | AWS, Azure, GCP, Terraform, Docker, Kubernetes, GitHub Actions |
+| **Machine Learning & AI** | MLflow, TensorFlow, Keras, PyTorch, scikit-learn, LLM / RAG |
+| **Visualization** | Matplotlib, Seaborn, Power BI |
 | **Web** | Streamlit, Flask, FastAPI |

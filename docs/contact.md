@@ -14,7 +14,7 @@ Interested in discussing a project? I'm always happy to talk about:
 
 <div class="grid cards" markdown>
 
--   :material-email: **[hadjyoucef.amine@gmail.com](mailto:hadjyoucef.amine@gmail.com)**
+-   :material-email: **<a class="obfuscated-email" data-user="hadjyoucef.amine" data-domain="gmail.com" href="#">Email me</a><noscript>hadjyoucef.amine [at] gmail [dot] com</noscript>**
 
     ---
 
@@ -42,9 +42,8 @@ Interested in discussing a project? I'm always happy to talk about:
 
 ## Availability
 
-- Full-time positions in Data Engineering & AI architecture
-- Contract / consulting work (3-12 months)
-- Part-time advisory roles
+- **Main offer:** consulting and contract work (3-12 months) in data platform and AI architecture
+- Advisory and architecture reviews, on request
 - Technical training sessions (1-5 days)
 - Conference speaking, in person or remote
 

@@ -1,5 +1,5 @@
 ---
-description: "Amine Hadj-Youcef, PhD, Technical Lead Data Platform. 14+ years building AI, data and cloud platforms for energy, industry and finance."
+description: "Amine Hadj-Youcef, Technical Lead – Data & AI Platforms. 14+ years building Databricks, AWS, MLOps and AI platforms for energy, industry and finance."
 hide:
   - navigation
   - toc
@@ -13,11 +13,11 @@ hide:
 
 <p class="hero-badge">Consulting · Advisory · Training</p>
 
-<p class="hero-kicker">PhD · Technical Lead Data Platform</p>
+<p class="hero-kicker">Technical Lead – Data & AI Platforms</p>
 
 # Amine Hadj-Youcef
 
-Data-driven solution architect. I build scalable **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
+PhD in signal & image processing, data-driven solution architect. I build scalable **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
 
 [Work with me](contact.md){ .md-button .md-button--primary }
 [See my projects](projects.md){ .md-button }

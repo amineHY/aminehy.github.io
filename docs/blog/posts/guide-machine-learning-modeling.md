@@ -62,15 +62,15 @@ import pandas as pd
 
 # Chargement des données dans un DataFrame
 
-df = pd.read_csv('nom_du_fichier.csv')
+df = pd.read_csv("nom_du_fichier.csv")
 
 # Sélection des features (colonnes) pour X
 
-X = df[['feature1', 'feature2', 'feature3']]
+X = df[["feature1", "feature2", "feature3"]]
 
 # Définition de la variable cible y
 
-y = df['cible']
+y = df["cible"]
 ```
 
 Dans cet exemple, nous utilisons la fonction `train_test_split` de `scikit-learn` pour séparer les données en ensembles d'entraînement et de validation, avec `80%` des données utilisées pour l'entraînement et `20%` pour la validation.
@@ -133,7 +133,7 @@ categorical_transformer = OneHotEncoder()
 
 # Impute missing values with the mean
 
-imputer = SimpleImputer(strategy='mean')
+imputer = SimpleImputer(strategy="mean")
 
 # Définir les colonnes pour les transformations
 
@@ -145,14 +145,19 @@ categorical_cols = X.select_dtypes(include=["object"]).columns
 preprocessor = ColumnTransformer(
     transformers=[
         ("num", numerical_transformer, numerical_cols),
-        ("cat", categorical_transformer, categorical_cols)
-    ])
+        ("cat", categorical_transformer, categorical_cols),
+    ]
+)
 
 # Créer un pipeline pour l'entraînement
 
-model_pipeline = Pipeline(steps=[("imputer", imputer),
-                                 ("preprocessor", preprocessor),
-                                 ("classifier", LogisticRegression())])
+model_pipeline = Pipeline(
+    steps=[
+        ("imputer", imputer),
+        ("preprocessor", preprocessor),
+        ("classifier", LogisticRegression()),
+    ]
+)
 
 model_pipeline.fit(X, y)
 ```
@@ -174,12 +179,12 @@ from sklearn.preprocessing import StandardScaler
 
 # Chargement des données
 
-df = pd.read_csv('data.csv')
+df = pd.read_csv("data.csv")
 
 # Sélection des features et de la variable cible
 
-X = df.drop('target', axis=1)
-y = df['target']
+X = df.drop("target", axis=1)
+y = df["target"]
 
 # Split des données en ensemble d'entraînement et de test
 
@@ -228,8 +233,8 @@ data = pd.read_csv("data.csv")
 
 # sélectionner les features X et la variable cible y
 
-X = data.drop('target', axis=1)
-y = data['target']
+X = data.drop("target", axis=1)
+y = data["target"]
 
 # définir le modèle de régression linéaire
 
@@ -237,7 +242,7 @@ model = LinearRegression()
 
 # définir les hyperparamètres à ajuster
 
-param_grid = {'fit_intercept':[True,False], 'normalize':[True,False]}
+param_grid = {"fit_intercept": [True, False], "normalize": [True, False]}
 
 # définir la validation croisée
 
@@ -431,16 +436,14 @@ categorical_cols = ["Pclass", "Sex", "Embarked"]
 
 preprocessor = ColumnTransformer(
     transformers=[
-        ('num', StandardScaler(), numerical_cols),
-        ('cat', OneHotEncoder(), categorical_cols)
-    ])
+        ("num", StandardScaler(), numerical_cols),
+        ("cat", OneHotEncoder(), categorical_cols),
+    ]
+)
 
 # Construction du pipeline
 
-pipe = Pipeline([
-    ('preprocessor', preprocessor),
-    ('classifier', LogisticRegression())
-])
+pipe = Pipeline([("preprocessor", preprocessor), ("classifier", LogisticRegression())])
 
 # Séparation des données en données d'entraînement et de test
 
@@ -448,7 +451,7 @@ X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2)
 
 # Optimisation des hyperparamètres
 
-param_grid = {'classifier__C': [0.1, 1, 10], 'classifier__penalty': ['l1', 'l2']}
+param_grid = {"classifier__C": [0.1, 1, 10], "classifier__penalty": ["l1", "l2"]}
 grid = GridSearchCV(pipe, param_grid, cv=5)
 grid.fit(X_train, y_train)
 

@@ -1,5 +1,13 @@
 {% extends "base.html" %}
 
+{% block htmltitle %}
+  {% if page and page.is_homepage %}
+  <title>Amine Hadj-Youcef – Data &amp; AI Platforms Lead</title>
+  {% else %}
+  {{ super() }}
+  {% endif %}
+{% endblock %}
+
 {% block extrahead %}
   {% set title = page.title ~ " - " ~ config.site_name if page and page.title and not page.is_homepage else config.site_name %}
   {% set description = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
@@ -10,7 +18,9 @@
   <meta property="og:description" content="{{ description }}">
   <meta property="og:url" content="{{ page.canonical_url }}">
   <meta property="og:image" content="{{ image }}">
+  <meta property="og:image:alt" content="Portrait of Amine Hadj-Youcef">
   <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="{{ image }}">
   {% if page.is_homepage %}
   <script type="application/ld+json">
   {
@@ -19,7 +29,7 @@
     "name": "Amine Hadj-Youcef",
     "url": "{{ config.site_url }}",
     "image": "{{ image }}",
-    "jobTitle": "Technical Lead Data Platform",
+    "jobTitle": "Technical Lead – Data & AI Platforms",
     "description": "{{ config.site_description | replace('\n', ' ') | trim }}",
     "sameAs": [
       "https://www.linkedin.com/in/aminehy/",
@@ -27,7 +37,9 @@
       "https://amine-hy.medium.com/",
       "https://scholar.google.com/citations?user=NXUvxIMAAAAJ&hl=en"
     ],
-    "knowsAbout": ["Machine Learning", "MLOps", "Data Engineering", "Cloud Architecture", "Databricks"]
+    "worksFor": {"@type": "Organization", "name": "ENGIE"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Université Paris-Saclay"},
+    "knowsAbout": ["Machine Learning", "MLOps", "LLMOps", "Data Engineering", "Cloud Architecture", "Databricks", "AWS"]
   }
   </script>
   {% endif %}

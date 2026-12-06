@@ -21,4 +21,4 @@
 
 **Door:** one-way / two-way
 
-**Blast Radius:** merging to `master` deploys to https://aminehy.github.io/
+**Blast Radius:** merging to `master` deploys to <https://aminehy.github.io/>

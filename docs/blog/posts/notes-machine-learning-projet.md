@@ -32,7 +32,7 @@ En résumé, l'application du logarithme, la prédiction avec un modèle de mach
 
 ## Contrat de maintenance ML
 
-Le contrat de maintenance du modèle et le calendrier de ré-entraînement font référence à la gestion continue d'un modèle d'apprentissage automatique après son déploiement. 
+Le contrat de maintenance du modèle et le calendrier de ré-entraînement font référence à la gestion continue d'un modèle d'apprentissage automatique après son déploiement.
 
 Voici quelques étapes pour déterminer un contrat de maintenance du modèle et définir un calendrier de ré-entraînement :
 
