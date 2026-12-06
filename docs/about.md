@@ -75,9 +75,9 @@ Over the years I have worked with **ENGIE** (LEI and Solutions), **GreenFlex –
 
 ## Publications & research
 
-:material-book-open-variant: **8 peer-reviewed publications** in international journals and conferences (EUSIPCO, WoSSPA, GRETSI). [Full list](publications.md).
+:material-book-open-variant: **7 peer-reviewed publications** and a PhD thesis in signal and image processing and astrophysics (A&A, IEEE TCI, EUSIPCO, WoSSPA, GRETSI). [Full list](publications.md).
 
-[![Publication metrics on Google Scholar](assets/images/image_2024-12-29-13-10-59_.png){ width=520 loading=lazy }](https://scholar.google.fr/citations?hl=en&user=NXUvxIMAAAAJ)
+<!-- research-stats -->
 
 ## Skills matrix
 

@@ -48,6 +48,9 @@ theme:
 extra_css:
   - assets/stylesheets/extra.css
 
+hooks:
+  - hooks/research_stats.py
+
 extra_javascript:
   - assets/javascripts/email.js
 
@@ -88,6 +91,9 @@ extra:
     - icon: fontawesome/solid/graduation-cap
       link: https://scholar.google.com/citations?user=NXUvxIMAAAAJ&hl=en
       name: Google Scholar
+    - icon: fontawesome/brands/orcid
+      link: https://orcid.org/0000-0001-9313-5470
+      name: ORCID
 
 markdown_extensions:
   - admonition
