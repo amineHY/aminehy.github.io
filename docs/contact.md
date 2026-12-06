@@ -1,3 +1,7 @@
+---
+description: "Get in touch for consulting, data platform architecture, technical training or speaking."
+---
+
 # Contact
 
 Interested in discussing a project? I'm always happy to talk about:

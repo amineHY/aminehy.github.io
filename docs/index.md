@@ -1,4 +1,5 @@
 ---
+description: "Amine Hadj-Youcef, PhD, Technical Lead Data Platform. 14+ years building AI, data and cloud platforms for energy, industry and finance."
 hide:
   - navigation
   - toc
@@ -6,11 +7,11 @@ hide:
 
 <div class="hero" markdown>
 
-![Amine Hadj-Youcef](assets/images/photo_linkedin_2020.png){ .hero-photo }
+![Amine Hadj-Youcef](assets/images/photo_linkedin_2020.webp){ .hero-photo }
 
 <div class="hero-text" markdown>
 
-<p class="hero-badge"><span class="pulse"></span>Open to consulting, advisory &amp; training</p>
+<p class="hero-badge">Consulting · Advisory · Training</p>
 
 <p class="hero-kicker">PhD · Technical Lead Data Platform</p>
 
@@ -25,9 +26,15 @@ Data-driven solution architect. I build scalable **AI & data platforms** for ind
 </div>
 </div>
 
-<div class="logo-strip" aria-label="Companies I have worked with">
-<p class="logo-strip-label">Trusted by teams at</p>
-<div class="logo-marquee"><div class="logo-track"><img src="assets/logos/engie.svg" alt="Engie" loading="lazy"><img src="assets/logos/greenflex.jpg" alt="GreenFlex" loading="lazy"><img src="assets/logos/totalenergies.svg" alt="TotalEnergies" loading="lazy"><img src="assets/logos/sncf.svg" alt="SNCF Réseau" loading="lazy"><img src="assets/logos/tag.svg" alt="TAG Heuer" loading="lazy"><img src="assets/logos/dronevolt.svg" alt="Drone Volt" loading="lazy"><img src="assets/logos/atos.svg" alt="Atos" loading="lazy"><img src="assets/logos/tf1.svg" alt="TF1" loading="lazy"><img src="assets/logos/sopra.svg" alt="Sopra Steria" loading="lazy"><img src="assets/logos/decathlon.svg" alt="Decathlon" loading="lazy"><img src="assets/logos/bouygues.svg" alt="Bouygues" loading="lazy"><img src="assets/logos/engie.svg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/greenflex.jpg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/totalenergies.svg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/sncf.svg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/tag.svg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/dronevolt.svg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/atos.svg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/tf1.svg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/sopra.svg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/decathlon.svg" alt="" aria-hidden="true" loading="lazy"><img src="assets/logos/bouygues.svg" alt="" aria-hidden="true" loading="lazy"></div></div>
+<div class="logo-strip">
+<p class="logo-strip-label">Worked with</p>
+<div class="logo-row">
+--8<-- "logos-worked-with.html"
+</div>
+<p class="logo-strip-label">Trained teams at</p>
+<div class="logo-row">
+--8<-- "logos-trained.html"
+</div>
 </div>
 
 <div class="stats">

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {% set title = page.title ~ " - " ~ config.site_name if page and page.title and not page.is_homepage else config.site_name %}
+  {% set description = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
+  {% set image = config.site_url ~ "assets/images/photo_linkedin_2020.webp" %}
+  <meta property="og:type" content="{{ 'website' if page.is_homepage else 'article' }}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta property="og:image" content="{{ image }}">
+  <meta name="twitter:card" content="summary">
+  {% if page.is_homepage %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Amine Hadj-Youcef",
+    "url": "{{ config.site_url }}",
+    "image": "{{ image }}",
+    "jobTitle": "Technical Lead Data Platform",
+    "description": "{{ config.site_description | replace('\n', ' ') | trim }}",
+    "sameAs": [
+      "https://www.linkedin.com/in/aminehy/",
+      "https://github.com/aminehy",
+      "https://amine-hy.medium.com/",
+      "https://scholar.google.com/citations?user=NXUvxIMAAAAJ&hl=en"
+    ],
+    "knowsAbout": ["Machine Learning", "MLOps", "Data Engineering", "Cloud Architecture", "Databricks"]
+  }
+  </script>
+  {% endif %}
+{% endblock %}

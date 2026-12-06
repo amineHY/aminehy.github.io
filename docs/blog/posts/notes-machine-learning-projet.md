@@ -1,4 +1,5 @@
 ---
+description: "Notes pour un projet de machine learning : fit vs transform, fuite de données, transformation logarithmique et maintenance."
 slug: notes-machine-learning-projet
 date: 2022-06-05
 categories:

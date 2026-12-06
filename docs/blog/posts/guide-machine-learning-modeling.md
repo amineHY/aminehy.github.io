@@ -1,4 +1,5 @@
 ---
+description: "Guide de modélisation par machine learning : pipelines, validation croisée et recherche d'hyperparamètres avec scikit-learn."
 slug: guide-machine-learning-modeling
 date: 2022-03-05
 categories:
