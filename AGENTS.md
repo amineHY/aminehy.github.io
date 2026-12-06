@@ -14,19 +14,7 @@ uv run --frozen pytest                            # site structure tests only
 uv run --frozen ruff check . && uv run --frozen ruff format --check . && uv run --frozen ty check
 ```
 
-Every language in the repo is linted by pre-commit and CI: Python (ruff, ty, pytest in `tests/`, ruff also formats Python code blocks inside Markdown), Markdown (markdownlint-cli2, `.markdownlint-cli2.yaml`), YAML (yamllint), GitHub Actions (actionlint). Run `uv run --frozen pre-commit install` once to enable the git hook. Never use `pip` or `requirements.txt`; dependencies live in `pyproject.toml` and `uv.lock`.
-
-## Layout
-
-| Path | Purpose |
-|---|---|
-| `docs/*.md` | Pages (English): home, about, projects, publications, contact, resume |
-| `docs/blog/posts/*.md` | Articles (mostly French); each needs front-matter `title`, `description`, `date`, `slug`, `categories`, `tags` |
-| `docs/assets/` | `logos/` (SVG/JPG), `images/`, `stylesheets/extra.css` (all custom CSS) |
-| `includes/` | HTML snippets shared by pages, included with `--8<-- "logos-*.html"` |
-| `overrides/main.html` | Open Graph tags and JSON-LD |
-| `tests/` | pytest checks: front-matter, slugs, redirect targets, asset references, image size |
-| `mkdocs.yml` | Nav, theme, plugins, redirects from the old Hugo URLs |
+Run `uv run --frozen pre-commit install` once to enable the git hook. Never use `pip` or `requirements.txt`; dependencies live in `pyproject.toml` and `uv.lock`.
 
 ## Conventions
 
@@ -34,7 +22,6 @@ Every language in the repo is linted by pre-commit and CI: Python (ruff, ty, pyt
 - Blog posts keep an explicit `slug:`; URLs are `/<slug>/`. Renaming a slug requires a `redirects` entry in `mkdocs.yml`.
 - Prefer Markdown and Material components (admonitions, tabs, mermaid) over raw HTML. Logos go in `docs/assets/logos/` and are listed once in `includes/`, not copied into pages.
 - Images: max 1600px wide, optimized (PNG quantized, WebP for photos with transparency). No file above 500 KB.
-- Files use LF endings, a final newline, no trailing whitespace (`.editorconfig`).
 - Diagrams are welcome, and animated SVG is preferred for process or flow explanations.
 - Stay factual: do not invent clients, metrics, availability or publications. Ask the owner when unsure.
 
