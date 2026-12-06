@@ -51,12 +51,13 @@ Il est important de noter que pour utiliser les méthodes read_parquet, vous dev
 Supprimer les valeurs manquantes, les valeurs aberrantes et les lignes dupliquées, afin d'obtenir des données propres pour l'analyse.
 
 Voici un exemple de code
+
 ```python
 import pandas as pd
 
 # charger le fichier csv
 
-df = pd.read_csv('data.csv')
+df = pd.read_csv("data.csv")
 
 # supprimer les valeurs manquantes
 
@@ -102,11 +103,11 @@ L'ajout ou la transformation des features peut être fait avec le code suivant:
 ```python
 # Ajout de nouvelles features
 
-df['new_feature'] = df['existing_feature_1'] + df['existing_feature_2']
+df["new_feature"] = df["existing_feature_1"] + df["existing_feature_2"]
 
 # Transformation des features existantes
 
-df['existing_feature'] = df['existing_feature'].apply(lambda x: np.log(x + 1))
+df["existing_feature"] = df["existing_feature"].apply(lambda x: np.log(x + 1))
 ```
 
 ## (Optionnel) Réduction de dimension
@@ -130,7 +131,6 @@ pca.fit(X_train)
 
 X_train_pca = pca.transform(X_train)
 X_valid_pca = pca.transform(X_valid)
-
 ```
 
 Ici, nous initialisons le modèle PCA avec `n_components=2` pour réduire les données à deux dimensions. Nous ajustons (entraînons) ensuite le modèle sur les données d'entraînement `X_train` et appliquons la réduction de dimension aux données d'entraînement et de validation `X_train_pca` et `X_valid_pca`.
@@ -173,7 +173,7 @@ print(df.describe())
 
 # Supprimer les valeurs aberrantes
 
-df = df[(df > df.mean() - 3*df.std()) & (df < df.mean() + 3*df.std())]
+df = df[(df > df.mean() - 3 * df.std()) & (df < df.mean() + 3 * df.std())]
 
 # Vérifier les valeurs aberrantes après suppression
 
@@ -205,7 +205,7 @@ print(df.describe())
 
 # Dessiner des histogrammes pour les features numériques
 
-df.hist(bins=50, figsize=(20,15))
+df.hist(bins=50, figsize=(20, 15))
 plt.show()
 
 # Calculer la corrélation entre les features numériques
@@ -232,7 +232,7 @@ import matplotlib.pyplot as plt
 
 # Charger les données dans un DataFrame pandas
 
-df = pd.read_csv('data.csv')
+df = pd.read_csv("data.csv")
 
 # Aperçu des données
 
@@ -244,14 +244,14 @@ print(df.describe())
 
 # Visualisation de la distribution de la variable cible
 
-plt.hist(df['target'])
+plt.hist(df["target"])
 plt.show()
 
 # Visualisation de la relation entre 2 features numériques
 
-plt.scatter(df['feature_1'], df['feature_2'])
-plt.xlabel('feature_1')
-plt.ylabel('feature_2')
+plt.scatter(df["feature_1"], df["feature_2"])
+plt.xlabel("feature_1")
+plt.ylabel("feature_2")
 plt.show()
 ```
 

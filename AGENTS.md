@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Personal site of Amine Hadj-Youcef: MkDocs Material, Markdown, deployed to GitHub Pages at https://aminehy.github.io/.
+Personal site of Amine Hadj-Youcef: MkDocs Material, Markdown, deployed to GitHub Pages at <https://aminehy.github.io/>.
 This file is the single source of truth for AI agents (Copilot CLI, Claude Code, others). Keep it short; update it when conventions change.
 
 ## Commands
@@ -8,10 +8,13 @@ This file is the single source of truth for AI agents (Copilot CLI, Claude Code,
 ```bash
 uv sync                                          # install pinned deps (uv.lock)
 uv run mkdocs serve                              # preview on http://127.0.0.1:8000
-NO_MKDOCS_2_WARNING=1 uv run --frozen mkdocs build --strict   # validation gate (same as CI)
+NO_MKDOCS_2_WARNING=1 uv run --frozen mkdocs build --strict   # build gate (same as CI)
+uv run --frozen pre-commit run --all-files       # lint + tests gate (same as CI)
+uv run --frozen pytest                            # site structure tests only
+uv run --frozen ruff check . && uv run --frozen ruff format --check . && uv run --frozen ty check
 ```
 
-There is no Python code: do not add ruff, ty or tests unless Python files are introduced. Never use `pip` or `requirements.txt`; dependencies live in `pyproject.toml` and `uv.lock`.
+Every language in the repo is linted by pre-commit and CI: Python (ruff, ty, pytest in `tests/`, ruff also formats Python code blocks inside Markdown), Markdown (markdownlint-cli2, `.markdownlint-cli2.yaml`), YAML (yamllint), GitHub Actions (actionlint). Run `uv run --frozen pre-commit install` once to enable the git hook. Never use `pip` or `requirements.txt`; dependencies live in `pyproject.toml` and `uv.lock`.
 
 ## Layout
 
@@ -22,6 +25,7 @@ There is no Python code: do not add ruff, ty or tests unless Python files are in
 | `docs/assets/` | `logos/` (SVG/JPG), `images/`, `stylesheets/extra.css` (all custom CSS) |
 | `includes/` | HTML snippets shared by pages, included with `--8<-- "logos-*.html"` |
 | `overrides/main.html` | Open Graph tags and JSON-LD |
+| `tests/` | pytest checks: front-matter, slugs, redirect targets, asset references, image size |
 | `mkdocs.yml` | Nav, theme, plugins, redirects from the old Hugo URLs |
 
 ## Conventions
@@ -39,7 +43,7 @@ There is no Python code: do not add ruff, ty or tests unless Python files are in
 1. Frame the request and acceptance criteria. For anything non-trivial, write a short plan (files to change + verification command) and wait for approval.
 2. Work on a dedicated branch or worktree, never directly on `master`.
 3. Make the smallest change that meets the criteria.
-4. Run the validation gate above. Fix failures; **the same error three times means stop and escalate**.
+4. Run both gates above. Fix failures; **the same error three times means stop and escalate**.
 5. Review your own diff (`git diff`) before delivering.
 6. Open a PR. Never merge: a human approves.
 
