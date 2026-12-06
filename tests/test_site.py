@@ -1,5 +1,7 @@
 """Structural checks that `mkdocs build --strict` does not cover."""
 
+import importlib.util
+import json
 import re
 from pathlib import Path
 
@@ -59,3 +61,17 @@ def test_images_are_optimized() -> None:
     for image in (DOCS / "assets").rglob("*"):
         if image.is_file():
             assert image.stat().st_size <= 500 * 1024, f"{image.name} exceeds 500 KB"
+
+
+def test_research_stats_hook_fills_marker() -> None:
+    spec = importlib.util.spec_from_file_location(
+        "research_stats", ROOT / "hooks/research_stats.py"
+    )
+    assert spec
+    assert spec.loader
+    hook = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(hook)
+    html = hook.on_page_markdown(hook.MARKER)
+    assert hook.MARKER not in html
+    stats = json.loads((ROOT / "data/research-stats.json").read_text(encoding="utf-8"))
+    assert f'<span class="stat-value">{stats["citations"]}</span>' in html

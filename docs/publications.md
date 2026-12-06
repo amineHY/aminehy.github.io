@@ -1,10 +1,14 @@
 ---
-description: "8 peer-reviewed publications in signal and image processing, astrophysics and machine learning."
+description: "Peer-reviewed publications in signal and image processing, astrophysics and machine learning, with citation metrics."
 ---
 
 # Publications
 
-8 peer-reviewed publications in international journals and conferences. Profile: [Google Scholar](https://scholar.google.com/citations?user=NXUvxIMAAAAJ&hl=en) · [HAL](https://cv.hal.science/mohamed-elamine-hadj-youcef).
+2 journal articles, 5 conference papers and a PhD thesis. Profiles: [Google Scholar](https://scholar.google.com/citations?user=NXUvxIMAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-9313-5470) · [HAL](https://cv.hal.science/mohamed-elamine-hadj-youcef).
+
+## Research impact
+
+<!-- research-stats -->
 
 ## International journals
 
@@ -14,8 +18,8 @@ description: "8 peer-reviewed publications in signal and image processing, astro
 ## International conferences
 
 1. Hadj-Youcef, M. A., Bousbia-Salah, A., & Adnane, M. (2018). [Feature selection applied to wavelet packet transform for an efficient EEG signal classification](https://ieeexplore.ieee.org/abstract/document/8613366). *2018 International Conference on Electrical Sciences and Technologies in Maghreb*.
-2. Hadj-Youcef, M. A., & Abergel, A. (2017). [Restauration d'objets astrophysiques à partir de données multispectrales floues et une réponse instrument non stationnaire](https://hal.science/hal-01596257/). *GdR ISIS*.
-3. Orieux, F., Fraysse, A., & Abergel, A. (2018). [Restoration from multispectral blurred data with non-stationary instrument response](https://ieeexplore.ieee.org/abstract/document/8081258). 1–5.
+2. Hadj-Youcef, M. A., Orieux, F., Fraysse, A., & Abergel, A. (2017). [Restauration d'objets astrophysiques à partir de données multispectrales floues et d'une réponse instrument non-stationnaire](https://hal.science/hal-01596257/). *26e Colloque GRETSI*.
+3. Hadj-Youcef, M. A., Orieux, F., Fraysse, A., & Abergel, A. (2017). [Restoration from multispectral blurred data with non-stationary instrument response](https://ieeexplore.ieee.org/abstract/document/8081258). *2017 25th European Signal Processing Conference (EUSIPCO)*, 503–507.
 4. Hadj-Youcef, M. A., Orieux, F., Fraysse, A., & Abergel, A. (2018). [Spatio-spectral multichannel reconstruction from few low-resolution multispectral data](https://ieeexplore.ieee.org/document/8553166). *2018 26th European Signal Processing Conference (EUSIPCO)*, 1980–1984.
 5. Hadj-Youcef, M. A., Adnane, M., & Bousbia-Salah, A. (2013). [Detection of epileptics during seizure-free periods](https://ieeexplore.ieee.org/abstract/document/6602363). *WoSSPA 2013*, 209–213.
 

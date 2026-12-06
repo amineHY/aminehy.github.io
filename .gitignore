@@ -31,3 +31,5 @@ node_modules
 # MkDocs
 .venv/
 site/
+__pycache__/
+*.pyc

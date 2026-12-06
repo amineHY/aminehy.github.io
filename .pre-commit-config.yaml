@@ -58,4 +58,4 @@ repos:
         entry: env NO_MKDOCS_2_WARNING=1 uv run --frozen mkdocs build --strict
         language: system
         pass_filenames: false
-        files: ^(docs/|includes/|overrides/|mkdocs\.yml)
+        files: ^(docs/|includes/|overrides/|hooks/|data/|mkdocs\.yml)
