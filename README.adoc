@@ -1,66 +1,58 @@
 = README
 :toc: auto
 
-image:https://github.com/amineHY/aminehy.github.io/actions/workflows/hugo.yml/badge.svg["Deploy Hugo site to Pages", link="https://github.com/amineHY/aminehy.github.io/actions/workflows/hugo.yml"]
+image:https://github.com/amineHY/aminehy.github.io/actions/workflows/pages.yml/badge.svg["Deploy MkDocs site to Pages", link="https://github.com/amineHY/aminehy.github.io/actions/workflows/pages.yml"]
 
-== Installation
+The site is built with link:https://squidfunk.github.io/mkdocs-material/[MkDocs Material]. Pages are plain Markdown in `docs/`.
 
-* Installation of link:https://go.dev/doc/install[Go]
-* Installation of link:https://gohugo.io/installation/linux/[Hugo]
-
-
-
-[IMPORTANT]
-====
-* Make sure to install `Go` first, then install `Hugo`
-* Add `env` variable ao `~/.bashrc`
-
-    export PATH=$PATH:/usr/local/go/bin
-====
-
-== Run website in development
+== Run locally
 
 [source, bash]
 ----
-git clone --recurse-submodules https://github.com/amineHY/aminehy.github.io.git
-
-hugo server --port=8080
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+mkdocs serve            # http://127.0.0.1:8000
 ----
 
-== Quick start
+Check before pushing:
 
-* link:https://gohugo.io/getting-started/quick-start/[Quick start using Hugo]
-
-
-* Follow the steps here to create a new hugo website : link:https://gohugo.io/getting-started/quick-start/[Quick Start project]
-
-
-== Hugo Theme 
-* Hugo-Coder : https://github.com/luizdepra/hugo-coder
-
-== Adding content to the website
-
-* Use the command
-+
-[source]
+[source, bash]
 ----
-hugo new posts/my-first-post.md
+NO_MKDOCS_2_WARNING=1 mkdocs build --strict
 ----
 
-* Build the website (including draft posts)
-+
-[source]
+== Layout
+
+[cols="1,3"]
+|===
+| Path | Holds
+
+| `docs/*.md` | Home, About, Projects, Publications, Resume, Contact
+| `docs/blog/posts/` | One Markdown file per article
+| `docs/assets/` | Images and `stylesheets/extra.css` (theme)
+| `mkdocs.yml` | Navigation, theme, plugins
+|===
+
+== Add an article
+
+Create `docs/blog/posts/my-article.md`:
+
+[source, markdown]
 ----
-hugo server --buildDrafts
-hugo server -D
+---
+date: 2026-12-06
+slug: my-article
+categories:
+  - AI Engineering
+---
+
+# Title
+
+Intro paragraph.
+
+<!-- more -->
+
+Rest of the article. Mermaid diagrams, admonitions, tabs and task lists are enabled.
 ----
 
-== Adding content
-Hugo renders the homepage from `content/_index.*`. This repository currently keeps that file empty, so you can either:
-
-- copy an existing page and rename it to `content/_index.adoc` (or `_index.md`) with the desired front matter
-- or keep the file empty but use Hugo partials and the `content/common/` fragments to drive the hero/sections that the Hugo Coder theme expects
-
-Once the file exists, edit it with Markdown or Asciidoc to add your hero, headings, lists, images, or Hugo shortcodes just like any other page.
-
-
+Merging to `master` deploys through GitHub Actions (`.github/workflows/pages.yml`).

@@ -27,8 +27,8 @@ Thumbs.db
 *.sublime-workspace
 *.vscode
 
-# Hugo Files
-public/
-resources/
-
 node_modules
+
+# MkDocs
+.venv/
+site/
