@@ -17,7 +17,7 @@ Check before pushing:
 
 [source, bash]
 ----
-NO_MKDOCS_2_WARNING=1 uv run mkdocs build --strict
+NO_MKDOCS_2_WARNING=1 uv run --frozen mkdocs build --strict
 ----
 
 Dependencies live in `pyproject.toml` and `uv.lock`. There is no Python code in this repository, so ruff and ty are not configured.

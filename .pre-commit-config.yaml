@@ -12,3 +12,5 @@ repos:
       - id: mixed-line-ending
         args: [--fix=lf]
       - id: detect-private-key
+      - id: no-commit-to-branch
+        args: [--branch, master]

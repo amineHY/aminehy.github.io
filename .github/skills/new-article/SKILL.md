@@ -25,3 +25,12 @@ tags:
 4. **Assets**: optimize images (max 1600px, under 500 KB) in `docs/assets/images/`.
 5. **Validate**: `NO_MKDOCS_2_WARNING=1 uv run --frozen mkdocs build --strict`, then check `site/<slug>/index.html` exists.
 6. **Deliver**: commit on a branch and open a PR. Do not merge or push to `master`.
+
+## Replay cases
+
+Re-run these when the skill changes; each must end with a passing strict build.
+
+1. Import a Markdown file with no front-matter: the skill adds all six fields and a `<!-- more -->` marker.
+2. Title with accents and punctuation ("Données : où ça ?"): slug is ASCII kebab-case (`donnees-ou-ca`).
+3. Request to rename an existing article: the skill adds a `redirects` entry in `mkdocs.yml` instead of breaking the old URL.
+4. Source text states a client or figure the skill cannot verify: it asks the owner instead of publishing it.
