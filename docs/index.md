@@ -11,13 +11,13 @@ hide:
 
 <div class="hero-text" markdown>
 
-<p class="hero-badge">Consulting · Advisory · Training</p>
-
-<p class="hero-kicker">Technical Lead – Data & AI Platforms</p>
+<p class="hero-kicker">Technical Lead – Data Platform, AI & Solution Architecture at ENGIE</p>
 
 # Amine Hadj-Youcef
 
-PhD in signal & image processing, data-driven solution architect. I build scalable **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
+PhD in signal & image processing, data-driven solution architect. At ENGIE I lead the design of a **governed Databricks data platform**: lakehouse architecture, ingestion framework, infrastructure as code and AI-assisted engineering. I also build **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
+
+<p class="hero-badge">Also available for consulting · advisory · training</p>
 
 [Work with me](contact.md){ .md-button .md-button--primary }
 [See my projects](projects.md){ .md-button }
@@ -77,6 +77,7 @@ PhD in signal & image processing, data-driven solution architect. I build scalab
 ## Results I have delivered
 
 <div class="results">
+<div><span class="stat-value">Lakehouse</span><strong>one governed data platform</strong><span class="stat-label">Medallion architecture, ingestion framework, Delta Sharing and governance as code · ENGIE</span></div>
 <div><span class="stat-value">25%</span><strong>lower energy costs</strong><span class="stat-label">Real-time optimization across 500+ industrial sites · GreenFlex – TotalEnergies</span></div>
 <div><span class="stat-value">35%</span><strong>less unplanned maintenance</strong><span class="stat-label">Predictive maintenance for rail infrastructure · SNCF Réseau</span></div>
 <div><span class="stat-value">10,000+</span><strong>documents routed per month</strong><span class="stat-label">LLM-based classification for customer service · TAG Heuer – LVMH</span></div>

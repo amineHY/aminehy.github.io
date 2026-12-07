@@ -1,12 +1,88 @@
 ---
-description: "Case studies in AI/ML, data engineering and cloud architecture: real-time energy optimization, predictive maintenance, LLM document classification."
+description: "Case studies in data platforms, AI/ML and cloud architecture: governed Databricks lakehouse, ingestion framework, predictive maintenance, LLM classification."
 ---
 
 # Projects & case studies
 
 Selected projects in AI/ML, Data Engineering and Cloud Architecture. Client details are kept confidential; these case studies illustrate the challenges I solve.
 
-## Professional projects
+## Data platform engineering at ENGIE
+
+Since 2024 I have been the technical lead of an enterprise data platform at ENGIE: architecture, standards, delivery tooling and team enablement. Internal names and figures stay confidential.
+
+![Governed lakehouse data flow: sources, bronze, silver, gold and consumers, with governance and infrastructure as code across every layer](assets/images/data-platform-flow.svg){ .how-i-work loading=lazy }
+
+### :material-database-cog: Governed lakehouse platform on Databricks
+
+**Context:** ENGIE · **Challenge:** give many business teams one trusted, governed platform for their data, from raw sources to shared datamarts, and replace legacy ETL (Informatica).
+
+=== "Solution"
+
+    - Medallion architecture (bronze, silver, gold) on Databricks Unity Catalog, across separate development, test, pre-production and production environments
+    - One gold datamart per business domain, each with an owning team
+    - Event-driven orchestration: gold jobs start when their upstream tables change, instead of one large nightly job
+    - Delta Sharing to expose curated data to external consumers and Power BI
+    - Governance as code: ownership, tags, descriptions and grants declared in YAML and Terraform, with generated catalogs and nightly drift detection
+    - Internal web apps for table lineage (bronze to shares, with impact analysis) and platform monitoring (assets, jobs, costs, access)
+
+=== "Impact"
+
+    - One standard path from source to consumer for every team
+    - Smaller, independent jobs: faster refresh and easier incident isolation
+    - Access and metadata reviewed in pull requests, not changed by hand
+    - Impact of a change visible before it ships, through lineage
+
+=== "Stack"
+
+    Databricks · Unity Catalog · Delta Lake · Delta Sharing · Databricks Asset Bundles · Terraform · GitHub Actions · Python · React · Power BI
+
+### :material-pipe: Config-driven ingestion framework and platform tooling
+
+**Context:** ENGIE · **Challenge:** onboard dozens of source applications quickly, with the same quality, security and deployment rules for each.
+
+=== "Solution"
+
+    - Reusable Python ingestion framework: each project declares its tables in YAML, validated by Pydantic models and JSON schemas
+    - Connectors for relational databases (Oracle, SQL Server, PostgreSQL, MySQL, AS400), Salesforce and Salesforce Data Cloud, and SharePoint through Microsoft Graph
+    - Versioned Terraform modules for catalogs, schemas, external locations, storage credentials, jobs, grants and Delta Sharing
+    - Reusable GitHub Actions pipeline: plan and deploy to pre-production on pull requests, release to production from a version tag with an approval gate
+    - Config-driven CLI to provision the AWS data hub (S3, IAM), with dry run and safe re-runs
+    - Migration of the project fleet from GitLab CI to GitHub Actions with a guarded, automated workflow
+    - Terraform for shared compute: cluster policies, instance pools and SQL warehouses
+
+=== "Impact"
+
+    - New source onboarded with configuration, not new code
+    - Every ingestion project built, tested and deployed the same way
+    - Fixes and upgrades rolled out to the whole fleet from one place
+    - Production changes only through reviewed, versioned releases
+
+=== "Stack"
+
+    Python · Pydantic · PySpark · Databricks · Terraform · AWS (S3, IAM) · GitHub Actions · pytest · uv
+
+### :material-robot-outline: AI-assisted engineering at team scale
+
+**Context:** ENGIE · **Challenge:** make AI coding agents useful and safe on a multi-repository data platform, for the whole team.
+
+=== "Solution"
+
+    - Shared catalogue of skills and agents for GitHub Copilot and Claude Code: table onboarding, Terraform, CI, ticketing, code review, architecture diagrams
+    - Workspace hub with agent instructions generated from one source, a repository map and session handoffs
+    - Guardrail hooks that block risky commands and check edits automatically
+    - Team documentation site (MkDocs, mirrored to Confluence): onboarding, tutorials, architecture decision records, runbooks, with browser tests
+
+=== "Impact"
+
+    - Repeated tasks turned into documented, reusable skills
+    - Agents follow the same standards and guardrails as engineers
+    - Faster onboarding for new team members
+
+=== "Stack"
+
+    GitHub Copilot CLI · Claude Code · MCP · MkDocs Material · Playwright · draw.io
+
+## Earlier projects
 
 ### :material-lightning-bolt: Real-time energy optimization platform
 
