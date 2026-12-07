@@ -77,13 +77,43 @@ PhD in signal & image processing, data-driven solution architect. At ENGIE I lea
 ## Results I have delivered
 
 <div class="results">
-<div><span class="stat-value">Lakehouse</span><strong>one governed data platform</strong><span class="stat-label">Medallion architecture, ingestion framework, Delta Sharing and governance as code · ENGIE</span></div>
+<div><span class="stat-value stat-word">Lakehouse</span><strong>one governed data platform</strong><span class="stat-label">Medallion architecture, ingestion framework, Delta Sharing and governance as code · ENGIE</span></div>
 <div><span class="stat-value">25%</span><strong>lower energy costs</strong><span class="stat-label">Real-time optimization across 500+ industrial sites · GreenFlex – TotalEnergies</span></div>
 <div><span class="stat-value">35%</span><strong>less unplanned maintenance</strong><span class="stat-label">Predictive maintenance for rail infrastructure · SNCF Réseau</span></div>
 <div><span class="stat-value">10,000+</span><strong>documents routed per month</strong><span class="stat-label">LLM-based classification for customer service · TAG Heuer – LVMH</span></div>
 </div>
 
 [See the case studies :material-arrow-right:](projects.md){ .md-button }
+
+## Domains I have worked in
+
+<div class="grid cards domains" markdown>
+
+-   :material-lightning-bolt: **Energy**
+
+    ENGIE · GreenFlex – TotalEnergies
+
+-   :material-rocket-launch: **Space & astrophysics**
+
+    JWST (NASA / ESA / CSA) · Institut d'Astrophysique Spatiale
+
+-   :material-train: **Rail & transport**
+
+    SNCF Réseau
+
+-   :material-watch: **Luxury & connected devices**
+
+    TAG Heuer – LVMH
+
+-   :material-quadcopter: **Drones & industrial inspection**
+
+    Drone Volt Group
+
+-   :material-school: **Education & research**
+
+    OpenClassrooms · Polytech Paris-Sud · Université Paris-Saclay
+
+</div>
 
 ## How I work
 
