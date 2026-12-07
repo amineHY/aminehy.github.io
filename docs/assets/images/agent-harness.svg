@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif">
+  <title id="t">Agent harness for a data platform team</title>
+  <desc id="d">A request goes through five harness layers around the AI coding agent: context, capabilities, guardrails, validation gates and evidence. The result is a reviewed pull request. Lessons learned feed back into the context layer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <style>
+      .flow { stroke-dasharray: 8 8; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -16; } }
+      .node { transform-box: fill-box; transform-origin: center; animation: pulse 5s ease-in-out infinite; }
+      .n2 { animation-delay: 1s; } .n3 { animation-delay: 2s; } .n4 { animation-delay: 3s; } .n5 { animation-delay: 4s; }
+      @keyframes pulse { 0%, 20%, 100% { transform: scale(1); } 10% { transform: scale(1.06); } }
+      .box { stroke-width: 2; fill: #1e293b; }
+      .ttl { fill: #f8fafc; font-size: 15px; font-weight: 600; }
+      .sub { fill: #cbd5e1; font-size: 12px; }
+      .cap { fill: #94a3b8; font-size: 13px; }
+      @media (prefers-reduced-motion: reduce) { .flow, .node { animation: none; } }
+    </style>
+  </defs>
+  <rect width="960" height="300" rx="18" fill="url(#bg)"/>
+  <text class="cap" x="480" y="32" text-anchor="middle">Request → AI coding agent (Claude Code, Copilot CLI) → reviewed pull request</text>
+
+  <path class="flow" d="M200 125 H215 M375 125 H390 M550 125 H565 M725 125 H740" stroke="url(#line)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path class="flow" d="M830 190 V240 H120 V190" stroke="#2dd4bf" stroke-opacity=".45" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <g class="node n1"><rect class="box" x="40" y="60" width="160" height="130" rx="12" stroke="#818cf8"/></g>
+  <g class="node n2"><rect class="box" x="215" y="60" width="160" height="130" rx="12" stroke="#8b9cf4"/></g>
+  <g class="node n3"><rect class="box" x="390" y="60" width="160" height="130" rx="12" stroke="#6fb6f0"/></g>
+  <g class="node n4"><rect class="box" x="565" y="60" width="160" height="130" rx="12" stroke="#4fd1c5"/></g>
+  <g class="node n5"><rect class="box" x="740" y="60" width="180" height="130" rx="12" stroke="#2dd4bf"/></g>
+
+  <g text-anchor="middle">
+    <text class="ttl" x="120" y="92">1 · Context</text>
+    <text class="sub" x="120" y="118">Generated AGENTS.md</text>
+    <text class="sub" x="120" y="136">and CLAUDE.md</text>
+    <text class="sub" x="120" y="154">Repository map</text>
+    <text class="sub" x="120" y="172">Memory, handoffs</text>
+
+    <text class="ttl" x="295" y="92">2 · Capabilities</text>
+    <text class="sub" x="295" y="118">Skills per task</text>
+    <text class="sub" x="295" y="136">Subagents by cost</text>
+    <text class="sub" x="295" y="154">MCP tools</text>
+    <text class="sub" x="295" y="172">(Jira, Confluence)</text>
+
+    <text class="ttl" x="470" y="92">3 · Guardrails</text>
+    <text class="sub" x="470" y="118">Hooks on commands</text>
+    <text class="sub" x="470" y="136">and edits</text>
+    <text class="sub" x="470" y="154">Permission rules</text>
+    <text class="sub" x="470" y="172">Branch protection</text>
+
+    <text class="ttl" x="645" y="92">4 · Gates</text>
+    <text class="sub" x="645" y="118">Lint, tests</text>
+    <text class="sub" x="645" y="136">Terraform plan</text>
+    <text class="sub" x="645" y="154">CI checks</text>
+    <text class="sub" x="645" y="172">Human review</text>
+
+    <text class="ttl" x="830" y="92">5 · Evidence</text>
+    <text class="sub" x="830" y="118">Pull request</text>
+    <text class="sub" x="830" y="136">with proof</text>
+    <text class="sub" x="830" y="154">Handoff note</text>
+    <text class="sub" x="830" y="172">CI audit trail</text>
+  </g>
+
+  <text class="cap" x="480" y="268" text-anchor="middle">Repeated tasks and lessons learned become new skills and rules</text>
+</svg>

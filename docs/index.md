@@ -15,7 +15,7 @@ hide:
 
 # Amine Hadj-Youcef
 
-PhD in signal & image processing, data-driven solution architect. At ENGIE I lead the design of a **governed Databricks data platform**: lakehouse architecture, ingestion framework, infrastructure as code and AI-assisted engineering. I also build **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
+PhD in signal & image processing, data-driven solution architect. At ENGIE I lead the design of a **governed Databricks data platform**: lakehouse architecture, ingestion framework, infrastructure as code, and an **agent harness** that lets AI coding agents work safely on the platform. I also build **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
 
 <p class="hero-badge">Also available for consulting · advisory · training</p>
 
@@ -48,29 +48,29 @@ PhD in signal & image processing, data-driven solution architect. At ENGIE I lea
 
 <div class="grid cards two-col" markdown>
 
+-   :material-robot-outline: **Agentic engineering**
+
+    ---
+
+    Agent harnesses for Claude Code and Copilot CLI: instructions, skills, subagents, hooks, MCP and validation gates, following an AI-DLC workflow.
+
+-   :material-database-search: **AI-ready data platforms**
+
+    ---
+
+    Governed, documented data that assistants can use: Unity Catalog metadata, lineage, Genie and Agent Bricks.
+
 -   :material-brain: **AI & Machine Learning**
 
     ---
 
     NLP, LLMs, computer vision, time series and anomaly detection, taken to production.
 
--   :material-database-cog: **Data Engineering**
+-   :material-database-cog: **Data Engineering & Cloud**
 
     ---
 
-    Spark, Kafka, Airflow, Delta Lake and Databricks: batch and real-time pipelines at scale.
-
--   :material-cloud-check: **Cloud & MLOps**
-
-    ---
-
-    AWS, GCP, Azure, Docker, Kubernetes, MLflow, Terraform and CI/CD for data and ML.
-
--   :material-robot-outline: **Agentic engineering**
-
-    ---
-
-    Reliable AI-assisted development workflows with Copilot CLI and Claude Code.
+    Spark, Delta Lake and Databricks on AWS, GCP or Azure, with Terraform, MLflow and CI/CD.
 
 </div>
 

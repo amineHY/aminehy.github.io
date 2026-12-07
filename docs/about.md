@@ -60,7 +60,7 @@ Over the years I have worked with **ENGIE** (LEI and Solutions), **GreenFlex –
 </div>
 
 - :material-check: Lead the technical design of ENGIE's enterprise data platform: governed Databricks lakehouse, config-driven ingestion framework, infrastructure as code and CI/CD ([case studies](projects.md#data-platform-engineering-at-engie))
-- :material-check: Brought AI-assisted engineering to a data platform team, with shared skills, agents and guardrails
+- :material-check: Built an agent harness for a data platform team (skills, subagents, hooks, MCP, validation gates) and made the platform data AI-ready for Genie and Agent Bricks
 - :material-check: Designed ML pipelines processing millions of records daily
 - :material-check: Architected cloud-native platforms reducing costs by 40%
 - :material-check: Built real-time anomaly detection for energy optimization
@@ -90,7 +90,8 @@ Over the years I have worked with **ENGIE** (LEI and Solutions), **GreenFlex –
 | **Data platform & governance** | Unity Catalog, medallion architecture, Delta Sharing, lineage, governance as code |
 | **Cloud platforms** | AWS (S3, IAM, EMR, Lambda, SageMaker), GCP (BigQuery, Dataflow), Azure |
 | **MLOps & DevOps** | MLflow, Kubeflow, Docker, Kubernetes, Terraform modules, GitHub Actions, GitLab CI, Databricks Asset Bundles |
-| **AI-assisted engineering** | GitHub Copilot CLI, Claude Code, agent skills, hooks, MCP |
+| **AI-assisted engineering** | Claude Code, GitHub Copilot CLI, AI-DLC, agent harness (skills, subagents, hooks, MCP) |
+| **AI on data platforms** | Databricks Genie, Agent Bricks, Unity Catalog metadata for AI |
 | **Programming** | Python, Scala, SQL, PySpark, Bash |
 | **Frameworks** | TensorFlow, PyTorch, scikit-learn, Hugging Face, Pandas, NumPy |
 | **Databases** | PostgreSQL, MongoDB, Cassandra, Redis |

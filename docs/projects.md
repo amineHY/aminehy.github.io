@@ -61,26 +61,52 @@ Since 2024 I have been the technical lead of an enterprise data platform at ENGI
 
     Python · Pydantic · PySpark · Databricks · Terraform · AWS (S3, IAM) · GitHub Actions · pytest · uv
 
-### :material-robot-outline: AI-assisted engineering at team scale
+### :material-robot-outline: Agent harness for a data platform team
 
-**Context:** ENGIE · **Challenge:** make AI coding agents useful and safe on a multi-repository data platform, for the whole team.
+**Context:** ENGIE · **Challenge:** make AI coding agents useful and safe on a multi-repository data platform, for the whole team, following an AI-DLC workflow (AI-driven development lifecycle).
+
+![Agent harness: context, capabilities, guardrails, gates and evidence around the AI coding agent](assets/images/agent-harness.svg){ .how-i-work loading=lazy }
 
 === "Solution"
 
-    - Shared catalogue of skills and agents for GitHub Copilot and Claude Code: table onboarding, Terraform, CI, ticketing, code review, architecture diagrams
-    - Workspace hub with agent instructions generated from one source, a repository map and session handoffs
-    - Guardrail hooks that block risky commands and check edits automatically
-    - Team documentation site (MkDocs, mirrored to Confluence): onboarding, tutorials, architecture decision records, runbooks, with browser tests
+    - **Context:** agent instructions (AGENTS.md, CLAUDE.md) generated from one source for every repository, a machine-readable repository map, persistent memory and session handoffs
+    - **Capabilities:** a shared catalogue of skills and agents for Claude Code and GitHub Copilot (table onboarding, Terraform, CI, ticketing, code review, architecture diagrams), subagents chosen by cost, and MCP tools for Jira and Confluence
+    - **Guardrails:** hooks that check commands and edits before and after they run, permission rules, and branch protection
+    - **Gates:** lint, tests, Terraform plan and CI checks before any human review
+    - **Evidence:** every task ends with a pull request, its proof and a handoff note
+    - Team documentation site (MkDocs, mirrored to Confluence): onboarding, tutorials, architecture decision records and runbooks, readable by people and agents
 
 === "Impact"
 
-    - Repeated tasks turned into documented, reusable skills
+    - Repeated tasks turned into documented, reusable skills shared across the team
     - Agents follow the same standards and guardrails as engineers
+    - Supervised autonomy: agents run multi-step tasks, humans approve production changes
     - Faster onboarding for new team members
 
 === "Stack"
 
-    GitHub Copilot CLI · Claude Code · MCP · MkDocs Material · Playwright · draw.io
+    Claude Code · GitHub Copilot CLI · Agent skills · Hooks · Subagents · MCP · MkDocs Material · Playwright
+
+### :material-database-search: AI-ready data platform
+
+**Context:** ENGIE · **Challenge:** let business users and AI assistants find and query the right data, with answers they can trust.
+
+=== "Solution"
+
+    - Governed metadata as code: table and column descriptions, ownership and tags in Unity Catalog, kept in the repository and reviewed in pull requests
+    - A dedicated agent skill and auditor agent that write and check Unity Catalog documentation against a standard template
+    - End-to-end lineage from sources to shared datasets, so an assistant can explain where data comes from
+    - Genie and Agent Bricks assistants on top of the governed tables
+
+=== "Impact"
+
+    - Data that assistants can understand without tribal knowledge
+    - Same access rules for people and AI assistants, through Unity Catalog
+    - Documentation kept current as part of normal delivery, not as a separate project
+
+=== "Stack"
+
+    Databricks · Unity Catalog · Genie · Agent Bricks · Claude Code · Terraform
 
 ## Earlier projects
 
