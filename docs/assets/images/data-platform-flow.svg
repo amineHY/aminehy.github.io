@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif">
+  <title id="t">Governed lakehouse data flow</title>
+  <desc id="d">Source systems feed a config-driven ingestion framework into bronze, then silver and gold layers, which serve consumers through Delta Sharing and BI. Terraform, CI/CD, Unity Catalog governance, lineage and monitoring span every layer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <style>
+      .flow { stroke-dasharray: 8 8; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -16; } }
+      .node { transform-box: fill-box; transform-origin: center; animation: pulse 5s ease-in-out infinite; }
+      .n2 { animation-delay: 1s; } .n3 { animation-delay: 2s; } .n4 { animation-delay: 3s; } .n5 { animation-delay: 4s; }
+      @keyframes pulse { 0%, 20%, 100% { transform: scale(1); } 10% { transform: scale(1.06); } }
+      .box { stroke-width: 2; }
+      .ttl { fill: #f8fafc; font-size: 16px; font-weight: 600; }
+      .sub { fill: #cbd5e1; font-size: 12px; }
+      .band { fill: #94a3b8; font-size: 13px; }
+      @media (prefers-reduced-motion: reduce) { .flow, .node { animation: none; } }
+    </style>
+  </defs>
+  <rect width="960" height="280" rx="18" fill="url(#bg)"/>
+  <path class="flow" d="M170 100 H200 M350 100 H380 M530 100 H560 M710 100 H740" stroke="url(#line)" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <g class="node n1"><rect class="box" x="30" y="55" width="140" height="90" rx="12" fill="#1e293b" stroke="#818cf8"/></g>
+  <g class="node n2"><rect class="box" x="200" y="55" width="150" height="90" rx="12" fill="#1e293b" stroke="#8b9cf4"/></g>
+  <g class="node n3"><rect class="box" x="380" y="55" width="150" height="90" rx="12" fill="#1e293b" stroke="#6fb6f0"/></g>
+  <g class="node n4"><rect class="box" x="560" y="55" width="150" height="90" rx="12" fill="#1e293b" stroke="#4fd1c5"/></g>
+  <g class="node n5"><rect class="box" x="740" y="55" width="190" height="90" rx="12" fill="#1e293b" stroke="#2dd4bf"/></g>
+
+  <g text-anchor="middle">
+    <text class="ttl" x="100" y="92">Sources</text>
+    <text class="sub" x="100" y="113">Databases, SaaS CRM,</text>
+    <text class="sub" x="100" y="129">document stores</text>
+    <text class="ttl" x="275" y="92">Bronze</text>
+    <text class="sub" x="275" y="113">YAML-driven</text>
+    <text class="sub" x="275" y="129">ingestion framework</text>
+    <text class="ttl" x="455" y="92">Silver</text>
+    <text class="sub" x="455" y="113">Cleaned reference</text>
+    <text class="sub" x="455" y="129">and transactional data</text>
+    <text class="ttl" x="635" y="92">Gold</text>
+    <text class="sub" x="635" y="113">Domain datamarts,</text>
+    <text class="sub" x="635" y="129">event-driven jobs</text>
+    <text class="ttl" x="835" y="92">Consumers</text>
+    <text class="sub" x="835" y="113">Delta Sharing,</text>
+    <text class="sub" x="835" y="129">Power BI, applications</text>
+  </g>
+
+  <rect x="30" y="180" width="900" height="34" rx="10" fill="#818cf8" fill-opacity=".14" stroke="#818cf8" stroke-opacity=".5"/>
+  <text class="band" x="480" y="202" text-anchor="middle">Unity Catalog governance as code · ownership, tags, descriptions, grants</text>
+  <rect x="30" y="224" width="900" height="34" rx="10" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".5"/>
+  <text class="band" x="480" y="246" text-anchor="middle">Terraform · GitHub Actions CI/CD · drift detection · lineage and monitoring</text>
+  <text class="sub" x="480" y="34" text-anchor="middle" fill-opacity=".9">Medallion lakehouse on Databricks</text>
+</svg>

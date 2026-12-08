@@ -316,9 +316,47 @@
   color: var(--md-primary-fg-color);
 }
 
+/* Same value height in every card so the titles line up */
+.results .stat-value {
+  display: flex;
+  align-items: flex-end;
+  min-height: 2.8rem;
+  white-space: nowrap;
+}
+
+.results .stat-value.stat-word {
+  font-size: 1.9rem;
+}
+
+.results strong {
+  display: block;
+  margin-top: 0.3rem;
+}
+
 .results .stat-label {
   display: block;
   margin-top: 0.4rem;
   font-size: 0.78rem;
   opacity: 0.8;
+}
+
+/* Domains */
+.md-typeset .grid.cards.domains {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+
+.md-typeset .grid.cards.domains > ul > li {
+  padding: 0.9rem 1rem;
+}
+
+.md-typeset .grid.cards.domains p {
+  margin: 0.3rem 0 0;
+  font-size: 0.78rem;
+  opacity: 0.8;
+}
+
+.md-typeset .grid.cards.domains p:first-child {
+  margin-top: 0;
+  font-size: inherit;
+  opacity: 1;
 }

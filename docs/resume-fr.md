@@ -15,10 +15,18 @@ description: "CV d'Amine Hadj-Youcef : Technical Lead – Data & AI Platforms, e
 
 Responsable technique Data Platform, IA & architecture solutions : cadrage technique, recevabilité des demandes et conduite de la plateforme, définition et respect des standards, montée en compétence et formation des équipes.
 
+- Conception d'un lakehouse medallion sur Databricks Unity Catalog : datamarts par domaine métier, jobs déclenchés par événements, Delta Sharing vers les consommateurs externes.
+- Développement d'un framework d'ingestion Python piloté par configuration (bases de données, Salesforce, SharePoint) et de modules Terraform versionnés, utilisés par l'ensemble des projets.
+- Mise en place de la gouvernance as code (ownership, tags, droits), de pipelines GitHub Actions réutilisables avec mises en production validées, et d'une détection de drift quotidienne.
+- Migration des projets d'ingestion de GitLab CI vers GitHub Actions.
+- Développement d'applications web de lineage et de supervision de la plateforme, et d'un site de documentation pour l'équipe.
+- Construction d'un harness d'agents pour l'équipe (skills partagés, subagents, hooks, MCP, gates de validation) pour Claude Code et Copilot, selon un workflow AI-DLC.
+- Données de la plateforme rendues exploitables par l'IA : métadonnées Unity Catalog gouvernées et lineage, utilisés par des assistants Genie et Agent Bricks.
+
 **ENGIE Solutions France** · Paris, France · juin 2024 – juil. 2025
 { .tl-title }
 
-Technical lead d'une nouvelle plateforme d'intelligence de données sur le Cloud et migration de projets d'Informatica vers Databricks.
+Technical lead d'une nouvelle plateforme d'intelligence de données sur Databricks et AWS : socle de la plateforme, premiers projets d'ingestion et migration de projets d'Informatica vers Databricks.
 
 **GreenFlex (filiale de TotalEnergies)** · Paris, France · mai 2023 – mai 2024
 { .tl-title }
@@ -67,8 +75,10 @@ Lakehouse Fundamentals (Databricks, 2022) · Mentor AI (HackerMaker, 2019)
 | | |
 |---|---|
 | **Langages** | Python, SQL, Shell |
-| **Plateforme data** | Databricks, Unity Catalog, Delta Lake, Apache Spark, Apache Kafka, Apache Airflow |
-| **Cloud & DevOps** | AWS, Azure, GCP, Terraform, Docker, Kubernetes, GitHub Actions |
+| **Plateforme data** | Databricks, Unity Catalog, Delta Lake, Delta Sharing, Databricks Asset Bundles, Apache Spark, Apache Kafka, Apache Airflow |
+| **Cloud & DevOps** | AWS, Azure, GCP, Terraform, Docker, Kubernetes, GitHub Actions, GitLab CI |
+| **Ingénierie assistée par IA** | Claude Code, GitHub Copilot CLI, AI-DLC, harness d'agents (skills, subagents, hooks, MCP) |
+| **IA sur plateforme data** | Databricks Genie, Agent Bricks, métadonnées Unity Catalog pour l'IA |
 | **Machine Learning & IA** | MLflow, TensorFlow, Keras, PyTorch, scikit-learn, LLM / RAG |
 | **Visualisation** | Matplotlib, Seaborn, Power BI |
 | **Web** | Streamlit, Flask, FastAPI |

@@ -15,10 +15,18 @@ description: "Resume of Amine Hadj-Youcef: Technical Lead – Data & AI Platform
 
 Technical Lead – Data Platform, AI & Solution Architecture: technical scoping, intake of requests and running of the platform, definition and enforcement of standards, upskilling and training of teams.
 
+- Designed a medallion lakehouse on Databricks Unity Catalog, with domain datamarts, event-driven jobs and Delta Sharing to external consumers.
+- Built a config-driven Python ingestion framework (databases, Salesforce, SharePoint) and versioned Terraform modules used by the whole project fleet.
+- Set up governance as code (ownership, tags, grants), reusable GitHub Actions pipelines with gated production releases, and nightly drift detection.
+- Migrated the ingestion projects from GitLab CI to GitHub Actions.
+- Built lineage and platform-monitoring web apps, and a team documentation site.
+- Built an agent harness for the team (shared skills, subagents, hooks, MCP, validation gates) for Claude Code and Copilot, following an AI-DLC workflow.
+- Made the platform data AI-ready: governed Unity Catalog metadata and lineage, used by Genie and Agent Bricks assistants.
+
 **ENGIE Solutions France** · Paris, France · Jun 2024 – Jul 2025
 { .tl-title }
 
-Technical lead of a new cloud data intelligence platform, deployment and migration of projects from Informatica to Databricks.
+Technical lead of a new cloud data intelligence platform on Databricks and AWS: platform foundations, first ingestion projects, and migration of projects from Informatica to Databricks.
 
 **GreenFlex (TotalEnergies subsidiary)** · Paris, France · May 2023 – May 2024
 { .tl-title }
@@ -67,8 +75,10 @@ Lakehouse Fundamentals (Databricks, 2022) · Mentor AI (HackerMaker, 2019)
 | | |
 |---|---|
 | **Languages** | Python, SQL, Shell |
-| **Data platform** | Databricks, Unity Catalog, Delta Lake, Apache Spark, Apache Kafka, Apache Airflow |
-| **Cloud & DevOps** | AWS, Azure, GCP, Terraform, Docker, Kubernetes, GitHub Actions |
+| **Data platform** | Databricks, Unity Catalog, Delta Lake, Delta Sharing, Databricks Asset Bundles, Apache Spark, Apache Kafka, Apache Airflow |
+| **Cloud & DevOps** | AWS, Azure, GCP, Terraform, Docker, Kubernetes, GitHub Actions, GitLab CI |
+| **AI-assisted engineering** | Claude Code, GitHub Copilot CLI, AI-DLC, agent harness (skills, subagents, hooks, MCP) |
+| **AI on data platforms** | Databricks Genie, Agent Bricks, Unity Catalog metadata for AI |
 | **Machine Learning & AI** | MLflow, TensorFlow, Keras, PyTorch, scikit-learn, LLM / RAG |
 | **Visualization** | Matplotlib, Seaborn, Power BI |
 | **Web** | Streamlit, Flask, FastAPI |
