@@ -15,7 +15,7 @@ hide:
 
 # Amine Hadj-Youcef
 
-PhD in signal & image processing, data & AI platform architect. At ENGIE I led the deployment of a **governed Databricks data platform** and the migration from Informatica — then automated how it runs: YAML-configured ingestion, CI/CD gates that enforce the standards, access guardrails on a multi-team mono-repo, Copilot-assisted reviews, and feature teams validating their own pull requests. My current focus is making the platform **AI-ready**: documented, tagged Unity Catalog data that LLM agents can use safely, with governance and monitoring. I also build **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
+PhD in signal & image processing, data & AI platform architect. At ENGIE I led the deployment of a **governed Databricks data platform** and the migration from Informatica — then automated its operation: YAML-configured ingestion, CI/CD quality gates, access guardrails on a multi-team mono-repo, Copilot-assisted reviews, and autonomous delivery by feature teams. My current focus is making the platform **AI-ready**: documented, tagged Unity Catalog data that LLM agents can use safely, with governance and monitoring. I also build **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
 
 <p class="hero-badge">Also available for consulting · advisory · training</p>
 
@@ -77,7 +77,7 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
 ## Results I have delivered
 
 <div class="results">
-<div><span class="stat-value stat-word">Self-service</span><strong>a platform teams run autonomously</strong><span class="stat-label">Informatica → Databricks migration, YAML-configured ingestion, CI/CD standards and guardrails, feature teams shipping without a bottleneck · ENGIE</span></div>
+<div><span class="stat-value stat-word">Self-service</span><strong>a platform teams run autonomously</strong><span class="stat-label">Informatica → Databricks migration, YAML-configured ingestion, CI/CD standards and guardrails, autonomous delivery by feature teams · ENGIE</span></div>
 <div><span class="stat-value">25%</span><strong>lower energy costs</strong><span class="stat-label">Real-time optimization across 500+ industrial sites · GreenFlex – TotalEnergies</span></div>
 <div><span class="stat-value">35%</span><strong>less unplanned maintenance</strong><span class="stat-label">Predictive maintenance for rail infrastructure · SNCF Réseau</span></div>
 <div><span class="stat-value">10,000+</span><strong>documents routed per month</strong><span class="stat-label">LLM-based classification for customer service · TAG Heuer – LVMH</span></div>
