@@ -41,7 +41,7 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
 <div><span class="stat-value">14+</span><span class="stat-label">years in ML &amp; data (since 2012)</span></div>
 <div><span class="stat-value">50+</span><span class="stat-label">engineers trained</span></div>
 <div><span class="stat-value">8</span><span class="stat-label">peer-reviewed papers</span></div>
-<div><span class="stat-value">$10B</span><span class="stat-label">JWST mission contributed to</span></div>
+<div><span class="stat-value">JWST</span><span class="stat-label">PhD research on the NASA / ESA / CSA telescope</span></div>
 </div>
 
 ## How I can help
@@ -119,7 +119,7 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
 
 ![How I work: understand, design, build and ship, measure and iterate](assets/images/how-i-work.svg){ .how-i-work loading=lazy }
 
-## Latest articles
+## Selected articles
 
 <div class="grid cards" markdown>
 
@@ -134,12 +134,6 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
     ---
 
     Step by step: workspace, CloudFormation stack, and the platform administration cheat-sheet.
-
--   :material-chart-line: **[Machine Learning modeling guide](blog/posts/guide-machine-learning-modeling.md)**
-
-    ---
-
-    Pipelines, cross-validation and grid search with scikit-learn. *(French)*
 
 </div>
 
