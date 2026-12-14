@@ -8,7 +8,7 @@ Selected projects in AI/ML, Data Engineering and Cloud Architecture. Client deta
 
 ## Data platform engineering at ENGIE
 
-Since 2024 I have been the architect and technical lead of an enterprise data platform at ENGIE: architecture, standards, guardrails and team enablement — designed so feature teams ship autonomously, without everything going through me. Internal names and figures stay confidential.
+Since 2024 I have been the architect and technical lead of an enterprise data platform at ENGIE: architecture, standards, guardrails and team enablement — designed so feature teams can ship autonomously, within clear guardrails. Internal names and figures stay confidential.
 
 ![Governed lakehouse data flow: sources, bronze, silver, gold and consumers, with governance and infrastructure as code across every layer](assets/images/data-platform-flow.svg){ .how-i-work loading=lazy }
 
