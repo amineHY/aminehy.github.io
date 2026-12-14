@@ -1,16 +1,15 @@
 ---
-description: "Get in touch for consulting, data platform architecture, technical training or speaking."
+description: "Get in touch with Amine Hadj-Youcef, Data & AI Platform Architect: AI-ready data platforms, governance and guardrails for LLM agents."
 ---
 
 # Contact
 
-Interested in discussing a project? I'm always happy to talk about:
+I'm always happy to talk about:
 
-- :material-briefcase: **Consulting** on AI/ML projects
-- :material-lightbulb-on: **Architecture design** for data platforms
-- :material-account-group: **Technical training** for engineering teams
+- :material-lightbulb-on: **Data & AI platform architecture** — AI-ready platforms, governance, guardrails and monitoring for LLM agents
 - :material-microphone: **Speaking** at conferences and meetups
 - :material-handshake: **Collaboration** on research projects
+- :material-account-group: **Mentoring** engineers moving into data platform architecture
 
 <div class="grid cards" markdown>
 
@@ -39,29 +38,5 @@ Interested in discussing a project? I'm always happy to talk about:
     Technical articles.
 
 </div>
-
-## Availability
-
-- **Main offer:** consulting and contract work (3-12 months) in data platform and AI architecture
-- Advisory and architecture reviews, on request
-- Technical training sessions (1-5 days)
-- Conference speaking, in person or remote
-
-## How I can help
-
-=== "Companies"
-
-    - **AI/ML strategy**: roadmap and feasibility assessment
-    - **Platform architecture**: cloud-native data platforms
-    - **Data engineering**: scalable pipelines and infrastructure
-    - **MLOps**: production ML systems
-    - **Team training**: upskilling your engineers
-
-=== "Organizations"
-
-    - **Technical workshops**: hands-on training
-    - **Keynotes**: industry conferences and events
-    - **Curriculum development**: data science course design
-    - **Mentorship**: career guidance for engineers
 
 **Location:** Île-de-France, France · **Languages:** French (native), English (fluent), Arabic (native)

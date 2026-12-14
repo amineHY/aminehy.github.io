@@ -248,4 +248,4 @@ Since 2024 I have been the architect and technical lead of an enterprise data pl
 | **Cloud & MLOps** | AWS, GCP, Azure, Databricks, MLflow, Kubernetes, CI/CD |
 | **Industries** | Energy, transportation, luxury goods, finance, aerospace |
 
-[Work with me :material-arrow-right:](contact.md){ .md-button .md-button--primary }
+[Get in touch :material-arrow-right:](contact.md){ .md-button .md-button--primary }
