@@ -11,13 +11,13 @@ hide:
 
 <div class="hero-text" markdown>
 
-<p class="hero-kicker">Data & AI Platform Architect at ENGIE</p>
+<p class="hero-kicker">Data & AI Platform Architect</p>
 
 # Amine Hadj-Youcef
 
 PhD in signal & image processing, data & AI platform architect. At ENGIE I led the deployment of a **governed Databricks data platform** and the migration from Informatica — then automated its operation: YAML-configured ingestion, CI/CD quality gates, access guardrails on a multi-team mono-repo, Copilot-assisted reviews, and autonomous delivery by feature teams. My current focus is making the platform **AI-ready**: documented, tagged Unity Catalog data that LLM agents can use safely, with governance and monitoring. I also build **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
 
-<p class="hero-badge">Also available for consulting · advisory · training</p>
+<p class="hero-badge">Platform architecture · governance · guardrails</p>
 
 [Work with me](contact.md){ .md-button .md-button--primary }
 [See my projects](projects.md){ .md-button }
@@ -41,7 +41,7 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
 <div><span class="stat-value">14+</span><span class="stat-label">years in ML &amp; data (since 2012)</span></div>
 <div><span class="stat-value">50+</span><span class="stat-label">engineers trained</span></div>
 <div><span class="stat-value">8</span><span class="stat-label">peer-reviewed papers</span></div>
-<div><span class="stat-value">$10B</span><span class="stat-label">JWST mission contributed to</span></div>
+<div><span class="stat-value">JWST</span><span class="stat-label">PhD research on the NASA / ESA / CSA telescope</span></div>
 </div>
 
 ## How I can help
@@ -119,7 +119,7 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
 
 ![How I work: understand, design, build and ship, measure and iterate](assets/images/how-i-work.svg){ .how-i-work loading=lazy }
 
-## Latest articles
+## Selected articles
 
 <div class="grid cards" markdown>
 
@@ -135,11 +135,11 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
 
     Step by step: workspace, CloudFormation stack, and the platform administration cheat-sheet.
 
--   :material-chart-line: **[Machine Learning modeling guide](blog/posts/guide-machine-learning-modeling.md)**
+-   :material-database-check: **[Rendre une plateforme data AI-ready](blog/posts/plateforme-data-ai-ready.md)**
 
     ---
 
-    Pipelines, cross-validation and grid search with scikit-learn. *(French)*
+    Gouvernance, garde-fous et monitoring pour que les agents LLM travaillent sur des données fiables. *(French)*
 
 </div>
 

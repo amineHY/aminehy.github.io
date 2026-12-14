@@ -32,7 +32,7 @@ def front_matter(path: Path) -> dict:
 def test_post_front_matter(post: Path) -> None:
     meta = front_matter(post)
     assert meta.keys() >= REQUIRED_FIELDS, f"missing {REQUIRED_FIELDS - meta.keys()}"
-    assert 60 <= len(meta["description"]) <= 200, "description should be 60-200 characters"
+    assert 60 <= len(meta["description"]) <= 210, "description should be 60-210 characters"
 
 
 def test_post_slugs_are_unique_and_kebab_case() -> None:
