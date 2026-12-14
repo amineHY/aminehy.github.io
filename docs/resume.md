@@ -1,5 +1,5 @@
 ---
-description: "Resume of Amine Hadj-Youcef: Technical Lead – Data & AI Platforms. Experience, education and skills in Databricks, AWS, MLOps and AI."
+description: "Resume of Amine Hadj-Youcef: Data & AI Platform Architect. Experience, education and skills in Databricks, AWS, MLOps and AI."
 ---
 
 # Resume

@@ -63,6 +63,12 @@
   flex-shrink: 0;
 }
 
+/* Markdown wraps the image in a <p> flex item that would otherwise shrink */
+.hero > p:first-child {
+  flex: 0 0 190px;
+  margin: 0;
+}
+
 .hero-text h1 {
   margin: 0 0 0.4em;
   font-size: 2.6rem;

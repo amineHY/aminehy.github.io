@@ -1,5 +1,5 @@
 ---
-description: "CV d'Amine Hadj-Youcef : Technical Lead – Data & AI Platforms, expériences, formation et compétences en IA, data engineering et cloud."
+description: "CV d'Amine Hadj-Youcef : architecte de plateformes Data & IA, expériences, formation et compétences en IA, data engineering et cloud."
 ---
 
 # CV
