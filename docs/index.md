@@ -17,7 +17,7 @@ hide:
 
 PhD in signal & image processing, data & AI platform architect. At ENGIE I led the deployment of a **governed Databricks data platform** and the migration from Informatica — then automated its operation: YAML-configured ingestion, CI/CD quality gates, access guardrails on a multi-team mono-repo, Copilot-assisted reviews, and autonomous delivery by feature teams. My current focus is making the platform **AI-ready**: documented, tagged Unity Catalog data that LLM agents can use safely, with governance and monitoring. I also build **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
 
-<p class="hero-badge">Also available for consulting · advisory · training</p>
+<p class="hero-badge">Platform architecture · governance · guardrails</p>
 
 [Work with me](contact.md){ .md-button .md-button--primary }
 [See my projects](projects.md){ .md-button }
@@ -134,6 +134,12 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
     ---
 
     Step by step: workspace, CloudFormation stack, and the platform administration cheat-sheet.
+
+-   :material-database-check: **[Rendre une plateforme data AI-ready](blog/posts/plateforme-data-ai-ready.md)**
+
+    ---
+
+    Gouvernance, garde-fous et monitoring pour que les agents LLM travaillent sur des données fiables. *(French)*
 
 </div>
 
