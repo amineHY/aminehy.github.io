@@ -7,7 +7,7 @@ hide:
 
 <div class="hero" markdown>
 
-![Amine Hadj-Youcef](assets/images/photo_linkedin_2020.webp){ .hero-photo }
+![Amine Hadj-Youcef](assets/images/photo-profil.webp){ .hero-photo }
 
 <div class="hero-text" markdown>
 
