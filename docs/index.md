@@ -11,7 +11,7 @@ hide:
 
 <div class="hero-text" markdown>
 
-<p class="hero-kicker">Data & AI Platform Architect at ENGIE</p>
+<p class="hero-kicker">Data & AI Platform Architect</p>
 
 # Amine Hadj-Youcef
 
