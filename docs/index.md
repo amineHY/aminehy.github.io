@@ -26,7 +26,6 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
 </div>
 </div>
 
-
 !!! quote "En français"
 
     Docteur en traitement du signal et de l'image, architecte de plateformes Data & IA. Chez ENGIE, j'ai piloté le déploiement d'une **plateforme data Databricks gouvernée** et la migration depuis Informatica, puis automatisé son fonctionnement : ingestion configurée en YAML, contrôles qualité en CI/CD, garde-fous d'accès sur un mono-repo multi-équipes, revues assistées par Copilot et livraison autonome par les feature teams. Mon chantier actuel : rendre la plateforme **AI-ready**, avec des données Unity Catalog documentées et taguées que les agents LLM peuvent utiliser en sécurité, sous gouvernance et monitoring.
