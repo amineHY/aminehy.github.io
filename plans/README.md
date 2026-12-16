@@ -8,10 +8,10 @@ STOP conditions, and update the status row when done.
 
 | Plan | Title | Priority | Effort | Depends on | Status |
 |------|-------|----------|--------|------------|--------|
-| 001 | Restrict Pages workflow permissions | P1 | S | — | TODO |
+| 001 | Restrict Pages workflow permissions | P1 | S | — | DONE |
 | 002 | Make research-stats refresh reliable and automatic | P1 | M | — | TODO |
-| 003 | Clarify the homepage offer and align its proof | P1 | S | — | TODO |
-| 004 | Correct social-page metadata and email-link wording | P2 | S | — | TODO |
+| 003 | Clarify the homepage offer and align its proof | P1 | S | — | DONE |
+| 004 | Correct social-page metadata and email-link wording | P2 | S | — | DONE |
 
 ## Dependency notes
 
