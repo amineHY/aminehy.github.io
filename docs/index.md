@@ -138,11 +138,11 @@ I design governed **Data & AI platforms** that teams and LLM agents can use safe
 
     Context engineering, guardrails, validation gates and observability to move from assisted to supervised autonomy. *(French)*
 
--   :material-cloud-upload: **[Setup of Databricks on AWS](blog/posts/setup-databricks-aws.md)**
+-   :material-hammer-wrench: **[Harness engineering : rendre une plateforme data prête pour les agents IA](blog/posts/harness-engineering-plateforme-data-agents.md)**
 
     ---
 
-    Step by step: workspace, CloudFormation stack, and the platform administration cheat-sheet.
+    Contexte, skills, hooks et gates pour faire travailler Claude Code et Copilot sur une plateforme Databricks. *(French)*
 
 -   :material-database-check: **[Rendre une plateforme data AI-ready](blog/posts/plateforme-data-ai-ready.md)**
 
@@ -156,9 +156,9 @@ I design governed **Data & AI platforms** that teams and LLM agents can use safe
 
 <div class="cta-band" markdown>
 
-## Have a data or AI challenge?
+## Building a governed, AI-ready platform?
 
-From a first architecture review to a production platform, let's talk about what you need.
+I write and speak about platform architecture, guardrails and team enablement. Happy to exchange with peers working on the same problems.
 
 [Get in touch](contact.md){ .md-button .md-button--primary }
 [Connect on LinkedIn](https://www.linkedin.com/in/aminehy/){ .md-button }

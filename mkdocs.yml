@@ -85,9 +85,6 @@ extra:
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/in/aminehy/
       name: LinkedIn
-    - icon: fontawesome/brands/medium
-      link: https://amine-hy.medium.com/
-      name: Medium
     - icon: fontawesome/solid/graduation-cap
       link: https://scholar.google.com/citations?user=NXUvxIMAAAAJ&hl=en
       name: Google Scholar
@@ -129,12 +126,11 @@ nav:
   - Home: index.md
   - About: about.md
   - Projects: projects.md
-  - Articles:
-      - blog/index.md
-      - On Medium: medium.md
+  - Articles: blog/index.md
   - Publications: publications.md
   - Resume: resume.md
   - Contact: contact.md
 
 not_in_nav: |
   /resume-fr.md
+  /medium.md

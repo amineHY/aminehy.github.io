@@ -43,11 +43,11 @@ My approach combines academic rigor with pragmatic engineering: production-ready
     - CI/CD for ML models
     - Infrastructure as Code (Terraform)
 
--   :material-code-braces: **Programming & tools**
+-   :material-account-group-outline: **Platform governance & enablement**
 
     ---
 
-    Python · Scala · SQL · PySpark · TensorFlow · PyTorch · scikit-learn
+    Unity Catalog governance as code, access guardrails, documentation standards, onboarding and training that make teams autonomous.
 
 </div>
 
@@ -59,7 +59,7 @@ Over the years I have worked with **ENGIE** (LEI and Solutions), **GreenFlex –
 --8<-- "logos-worked-with.html"
 </div>
 
-- :material-check: Lead the technical design of ENGIE's enterprise data platform: governed Databricks lakehouse, config-driven ingestion framework, infrastructure as code and CI/CD ([case studies](projects.md#data-platform-engineering-at-engie))
+- :material-check: Led the technical design of ENGIE's enterprise data platform: governed Databricks lakehouse, config-driven ingestion framework, infrastructure as code and CI/CD ([case studies](projects.md#data-platform-engineering-at-engie))
 - :material-check: Built an agent harness for a data platform team (skills, subagents, hooks, MCP, validation gates) and made the platform data AI-ready for Genie and Agent Bricks
 - :material-check: Designed ML pipelines processing millions of records daily
 - :material-check: Architected cloud-native platforms reducing costs by 40%
@@ -72,8 +72,6 @@ Over the years I have worked with **ENGIE** (LEI and Solutions), **GreenFlex –
 - :material-account-group: **50+ consultants trained** from Boston Consulting Group, TF1, Bouygues, Sopra Steria, BPCE, Atos and Micropole on Apache Spark, Databricks and Data Science.
 - :material-school: **20+ professionals mentored** via OpenClassrooms in Data Science & Machine Learning.
 - :material-bank: **3 years as mentor** at École Polytech Paris Sud.
-
-![Mentoring feedback](assets/images/image_2024-05-05-18-30-00_.png){ width=500 loading=lazy }
 
 ## Publications & research
 
@@ -93,8 +91,6 @@ Over the years I have worked with **ENGIE** (LEI and Solutions), **GreenFlex –
 | **AI-assisted engineering** | Claude Code, GitHub Copilot CLI, AI-DLC, agent harness (skills, subagents, hooks, MCP) |
 | **AI on data platforms** | Databricks Genie, Agent Bricks, Unity Catalog metadata for AI |
 | **Programming** | Python, Scala, SQL, PySpark, Bash |
-| **Frameworks** | TensorFlow, PyTorch, scikit-learn, Hugging Face, Pandas, NumPy |
-| **Databases** | PostgreSQL, MongoDB, Cassandra, Redis |
 | **Languages** | French (native), English (fluent), Arabic (native) |
 
 ## Education & training institutions
