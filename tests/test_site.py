@@ -2,7 +2,10 @@
 
 import importlib.util
 import json
+import os
 import re
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -75,3 +78,29 @@ def test_research_stats_hook_fills_marker() -> None:
     assert hook.MARKER not in html
     stats = json.loads((ROOT / "data/research-stats.json").read_text(encoding="utf-8"))
     assert f'<span class="stat-value">{stats["citations"]}</span>' in html
+
+
+@pytest.fixture(scope="module")
+def built_site(tmp_path_factory: pytest.TempPathFactory) -> Path:
+    out = tmp_path_factory.mktemp("site")
+    subprocess.run(
+        [sys.executable, "-m", "mkdocs", "build", "--strict", "-q", "-d", str(out)],
+        cwd=ROOT,
+        env={**os.environ, "NO_MKDOCS_2_WARNING": "1"},
+        check=True,
+    )
+    return out
+
+
+@pytest.mark.parametrize(
+    ("page", "og_type"),
+    [
+        ("blog/plateforme-data-ai-ready/index.html", "article"),
+        ("contact/index.html", "website"),
+        ("blog/index.html", "website"),
+        ("404.html", "website"),
+    ],
+)
+def test_open_graph_type(built_site: Path, page: str, og_type: str) -> None:
+    html = (built_site / page).read_text(encoding="utf-8")
+    assert f'<meta property="og:type" content="{og_type}">' in html
