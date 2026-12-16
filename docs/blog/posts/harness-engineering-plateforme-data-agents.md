@@ -2,7 +2,6 @@
 title: "Harness engineering : rendre une plateforme data prête pour les agents IA"
 description: "Retour d'expérience : contexte, skills, hooks, gates et métadonnées gouvernées pour faire travailler Claude Code et Copilot sur une plateforme Databricks."
 date: 2026-12-07
-draft: true
 slug: harness-engineering-plateforme-data-agents
 categories:
   - AI Engineering
