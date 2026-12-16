@@ -1,6 +1,6 @@
-// Build the mailto link at runtime so the address never appears in the served HTML.
+// Rebuild the mailto link from the split data attributes (basic obfuscation, not a privacy boundary).
 function revealEmails() {
-  document.querySelectorAll("a.obfuscated-email").forEach((link) => {
+  document.querySelectorAll("a.email-link").forEach((link) => {
     const address = `${link.dataset.user}@${link.dataset.domain}`;
     link.href = `mailto:${address}`;
     link.textContent = address;

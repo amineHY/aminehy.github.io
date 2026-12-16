@@ -13,7 +13,7 @@ I'm always happy to talk about:
 
 <div class="grid cards" markdown>
 
--   :material-email: **<a class="obfuscated-email" data-user="hadjyoucef.amine" data-domain="gmail.com" href="#">Email me</a><noscript>hadjyoucef.amine [at] gmail [dot] com</noscript>**
+-   :material-email: **<a class="email-link" data-user="hadjyoucef.amine" data-domain="gmail.com" href="#">Email me</a><noscript>hadjyoucef.amine [at] gmail [dot] com</noscript>**
 
     ---
 

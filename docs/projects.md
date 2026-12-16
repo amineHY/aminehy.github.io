@@ -89,7 +89,7 @@ Since 2024 I have been the architect and technical lead of an enterprise data pl
 
 ### :material-database-search: AI-ready data platform
 
-**Context:** ENGIE · **Challenge:** let business users and AI assistants find and query the right data, with answers they can trust.
+**Context:** ENGIE · **Challenge:** let business users and AI assistants find and query the right data, with answers they can trust. Read the article (in French): [Rendre une plateforme data AI-ready](blog/posts/plateforme-data-ai-ready.md).
 
 === "Solution"
 
@@ -97,6 +97,8 @@ Since 2024 I have been the architect and technical lead of an enterprise data pl
     - A dedicated agent skill and auditor agent that write and check Unity Catalog documentation against a standard template
     - End-to-end lineage from sources to shared datasets, so an assistant can explain where data comes from
     - Genie and Agent Bricks assistants on top of the governed tables
+    - Answer quality measured as the share of correct answers on a reference set of business questions, beyond documentation coverage
+    - Inference costs tracked per domain
 
 === "Impact"
 
