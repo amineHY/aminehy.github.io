@@ -15,13 +15,12 @@ hide:
 
 # Amine Hadj-Youcef
 
-PhD in signal & image processing, data & AI platform architect. At ENGIE I led the deployment of a **governed Databricks data platform** and the migration from Informatica — then automated its operation: YAML-configured ingestion, CI/CD quality gates, access guardrails on a multi-team mono-repo, Copilot-assisted reviews, and autonomous delivery by feature teams. My current focus is making the platform **AI-ready**: documented, tagged Unity Catalog data that LLM agents can use safely, with governance and monitoring. I also build **AI & data platforms** for industry, energy and finance — from Machine Learning and MLOps to Big Data and Cloud architecture.
+I design governed **Data & AI platforms** that teams and LLM agents can use safely: documented data, access guardrails and monitoring. At ENGIE, I led the deployment of a Databricks data platform and the migration from Informatica. PhD in signal & image processing.
 
 <p class="hero-badge">Platform architecture · governance · guardrails</p>
 
 [Get in touch](contact.md){ .md-button .md-button--primary }
 [See my projects](projects.md){ .md-button }
-[Read the articles](blog/index.md){ .md-button }
 
 </div>
 </div>
@@ -44,7 +43,7 @@ PhD in signal & image processing, data & AI platform architect. At ENGIE I led t
 <div class="stats">
 <div><span class="stat-value">14+</span><span class="stat-label">years in ML &amp; data (since 2012)</span></div>
 <div><span class="stat-value">50+</span><span class="stat-label">engineers trained</span></div>
-<div><span class="stat-value">8</span><span class="stat-label">peer-reviewed papers</span></div>
+<div><span class="stat-value">7</span><span class="stat-label">peer-reviewed papers</span></div>
 <div><span class="stat-value">JWST</span><span class="stat-label">PhD research on the NASA / ESA / CSA telescope</span></div>
 </div>
 
