@@ -66,10 +66,6 @@ Projet JWST (NASA/ESA/CSA) : outils de traitement de données, articles scientif
 - **Master**, Université de Bordeaux, France (2015)
 - **Diplôme d'ingénieur**, École Nationale Polytechnique, Algérie (2012)
 
-## Certifications
-
-Lakehouse Fundamentals (Databricks, 2022) · Mentor AI (HackerMaker, 2019)
-
 ## Compétences techniques
 
 | | |

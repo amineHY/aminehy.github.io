@@ -25,18 +25,6 @@ I'm always happy to talk about:
 
     Professional profile and messages.
 
--   :fontawesome-brands-github: **[github.com/aminehy](https://github.com/aminehy/)**
-
-    ---
-
-    Code and teaching materials.
-
--   :fontawesome-brands-medium: **[amine-hy.medium.com](https://amine-hy.medium.com/)**
-
-    ---
-
-    Technical articles.
-
 </div>
 
 **Location:** Île-de-France, France · **Languages:** French (native), English (fluent), Arabic (native)

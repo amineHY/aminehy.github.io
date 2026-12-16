@@ -238,7 +238,7 @@ Since 2024 I have been the architect and technical lead of an enterprise data pl
 
 ## Open source & personal projects
 
-- :fontawesome-brands-medium: **[Data science blog](https://amine-hy.medium.com/)**: Spark optimization, MLOps best practices, Databricks workflow patterns, NLP with transformers. See also the [articles](blog/index.md).
+- :material-file-document-outline: **[Articles](blog/index.md)**: agentic engineering, AI-ready data platforms and Databricks patterns.
 - :fontawesome-brands-github: **[Teaching materials](https://github.com/aminehy/)**: Spark training (50+ consultants), data science project templates, ML pipeline examples.
 
 ## Areas of expertise

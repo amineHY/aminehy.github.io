@@ -4,4 +4,4 @@ description: "Notes and guides on agentic engineering, Machine Learning and data
 
 # Articles
 
-Notes and guides on agentic engineering, Machine Learning and data platforms. More on [Medium](../medium.md).
+Notes and guides on agentic engineering, Machine Learning and data platforms.
