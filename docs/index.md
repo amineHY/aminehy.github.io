@@ -27,7 +27,7 @@ I design governed **Data & AI platforms** that teams and LLM agents can use safe
 
 !!! quote "En français"
 
-    Docteur en traitement du signal et de l'image, architecte de plateformes Data & IA. Chez ENGIE, j'ai piloté le déploiement d'une **plateforme data Databricks gouvernée** et la migration depuis Informatica, puis automatisé son fonctionnement : ingestion configurée en YAML, contrôles qualité en CI/CD, garde-fous d'accès sur un mono-repo multi-équipes, revues assistées par Copilot et livraison autonome par les feature teams. Mon chantier actuel : rendre la plateforme **AI-ready**, avec des données Unity Catalog documentées et taguées que les agents LLM peuvent utiliser en sécurité, sous gouvernance et monitoring.
+    Je conçois des **plateformes Data & IA gouvernées** que les équipes et les agents LLM peuvent utiliser en sécurité : données documentées, garde-fous d'accès et monitoring. Chez ENGIE, j'ai piloté le déploiement d'une plateforme data Databricks et la migration depuis Informatica. Docteur en traitement du signal et de l'image.
 
 <div class="logo-strip">
 <p class="logo-strip-label">Worked with</p>
