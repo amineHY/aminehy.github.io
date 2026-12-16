@@ -63,6 +63,12 @@ I design governed **Data & AI platforms** that teams and LLM agents can use safe
 
     Governed, documented data that LLM agents can use safely: Unity Catalog metadata and tagging, lineage, access guardrails, monitoring of cost and answer quality, Genie and Agent Bricks.
 
+-   :material-account-group-outline: **Team enablement & training**
+
+    ---
+
+    Onboarding, training and mentoring that turn platform standards into team habits: documentation, tutorials and reviews that raise autonomy instead of creating dependency. 50+ engineers trained.
+
 -   :material-brain: **AI & Machine Learning**
 
     ---
