@@ -124,10 +124,6 @@ I design governed **Data & AI platforms** that teams and LLM agents can use safe
 
 </div>
 
-## How I work
-
-![How I work: understand, design, build and ship, measure and iterate](assets/images/how-i-work.svg){ .how-i-work loading=lazy }
-
 ## Selected articles
 
 <div class="grid cards" markdown>

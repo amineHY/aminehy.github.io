@@ -13,7 +13,7 @@ description: "Resume of Amine Hadj-Youcef: Data & AI Platform Architect. Experie
 **ENGIE** · Paris, France · Jul 2025 – present
 { .tl-title }
 
-Technical Lead – Data Platform, AI & Solution Architecture: technical scoping, intake of requests and running of the platform, definition and enforcement of standards, upskilling and training of teams.
+Data & AI Platform Architect (Technical Lead): technical scoping, intake of requests and running of the platform, definition and enforcement of standards, upskilling and training of teams.
 
 - Designed a medallion lakehouse on Databricks Unity Catalog, with domain datamarts, event-driven jobs and Delta Sharing to external consumers.
 - Built a config-driven Python ingestion framework (databases, Salesforce, SharePoint) and versioned Terraform modules used by the whole project fleet.

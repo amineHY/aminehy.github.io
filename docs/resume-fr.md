@@ -13,7 +13,7 @@ description: "CV d'Amine Hadj-Youcef : architecte de plateformes Data & IA, exp�
 **ENGIE** · Paris, France · juil. 2025 – présent
 { .tl-title }
 
-Responsable technique Data Platform, IA & architecture solutions : cadrage technique, recevabilité des demandes et conduite de la plateforme, définition et respect des standards, montée en compétence et formation des équipes.
+Architecte de plateformes Data & IA (responsable technique) : cadrage technique, recevabilité des demandes et conduite de la plateforme, définition et respect des standards, montée en compétence et formation des équipes.
 
 - Conception d'un lakehouse medallion sur Databricks Unity Catalog : datamarts par domaine métier, jobs déclenchés par événements, Delta Sharing vers les consommateurs externes.
 - Développement d'un framework d'ingestion Python piloté par configuration (bases de données, Salesforce, SharePoint) et de modules Terraform versionnés, utilisés par l'ensemble des projets.

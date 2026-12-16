@@ -1,4 +1,5 @@
 ---
+draft: true
 description: "Panorama des bibliothèques de visualisation Python (PyViz), classées par popularité."
 slug: data-visualisation-python
 date: 2022-09-05
