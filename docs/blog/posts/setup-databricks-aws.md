@@ -1,4 +1,5 @@
 ---
+draft: true
 description: "Setup of Databricks on AWS step by step: workspace, CloudFormation stack and platform administration cheat-sheet."
 slug: setup-databricks-aws
 date: 2024-05-01

@@ -58,11 +58,6 @@ plugins:
   - search
   - redirects:
       redirect_maps:
-        posts/guide_1_data_science.md: blog/posts/guide-data-preparation-eda.md
-        posts/guide_2_machine_learning.md: blog/posts/guide-machine-learning-modeling.md
-        posts/guide_3_ml_concepts.md: blog/posts/notes-machine-learning-projet.md
-        posts/guide_4_data_visualiation.md: blog/posts/data-visualisation-python.md
-        posts/setup_databricks_aws/setup.md: blog/posts/setup-databricks-aws.md
         posts/index.md: blog/index.md
         article.md: medium.md
         cv_fr.md: resume-fr.md

@@ -96,6 +96,8 @@ I design governed **Data & AI platforms** that teams and LLM agents can use safe
 
 ## Domains I have worked in
 
+![Energy, space, rail, luxury watches, drones and education, connected by one data stream](assets/images/domains-banner.svg){ .domains-banner loading=lazy }
+
 <div class="grid cards domains" markdown>
 
 -   :material-lightning-bolt: **Energy**
@@ -123,10 +125,6 @@ I design governed **Data & AI platforms** that teams and LLM agents can use safe
     OpenClassrooms · Polytech Paris-Sud · Université Paris-Saclay
 
 </div>
-
-## How I work
-
-![How I work: understand, design, build and ship, measure and iterate](assets/images/how-i-work.svg){ .how-i-work loading=lazy }
 
 ## Selected articles
 
