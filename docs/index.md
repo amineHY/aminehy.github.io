@@ -96,6 +96,8 @@ I design governed **Data & AI platforms** that teams and LLM agents can use safe
 
 ## Domains I have worked in
 
+![Energy, space, rail, luxury watches, drones and education, connected by one data stream](assets/images/domains-banner.webp){ .domains-banner loading=lazy }
+
 <div class="grid cards domains" markdown>
 
 -   :material-lightning-bolt: **Energy**
