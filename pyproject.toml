@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Personal site of Amine Hadj-Youcef (MkDocs Material)"
 requires-python = ">=3.12"
 dependencies = [
-    "mkdocs-material==9.8.2",
+    "mkdocs-material==9.8.3",
     "mkdocs-redirects==1.2.3",
 ]
 
